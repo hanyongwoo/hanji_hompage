@@ -24,6 +24,8 @@
 
 * { margin:0; padding:0; box-sizing:border-box; }
 html, body { overflow-x: hidden; max-width: 100%; }
+/* hidden 은 sticky 헤더를 깨므로 지원 브라우저에서는 clip 사용 */
+@supports (overflow: clip) { html, body { overflow-x: clip; } }
 html { scroll-behavior:smooth; }
 body {
   background: var(--bg);

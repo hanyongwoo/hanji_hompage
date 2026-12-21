@@ -24,7 +24,7 @@
     '<a class="qm-item qm-kakao" href="' + KAKAO + '" target="_blank" rel="noopener" data-cta="qm-kakao">' +
       '<span class="qm-ic">' + I.kakao + '</span><span class="qm-lb">카톡</span><span class="qm-tip">카카오톡 1:1 상담</span></a>' +
     '<a class="qm-item" href="tel:+82' + TEL.replace(/-/g, '').slice(1) + '" data-cta="qm-call">' +
-      '<span class="qm-ic">' + I.phone + '</span><span class="qm-lb">전화</span><span class="qm-tip">' + TEL + ' · 평일 10–18시</span></a>' +
+      '<span class="qm-ic">' + I.phone + '</span><span class="qm-lb">전화</span><span class="qm-tip">' + TEL + ' · 평일 07–22시</span></a>' +
     '<button type="button" class="qm-item" data-copy="' + MAIL + '" data-cta="qm-mail">' +
       '<span class="qm-ic">' + I.mail + '</span><span class="qm-lb">메일</span><span class="qm-tip">' + MAIL + ' · 클릭하면 복사</span></button>' +
     '<a class="qm-item qm-quote" href="' + quoteHref + '" data-cta="qm-quote">' +
