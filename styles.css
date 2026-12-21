@@ -236,15 +236,8 @@ footer { padding: 56px 60px 36px; background: var(--text); color:#C7CCD3; }
   text-decoration:none; display:inline-flex; align-items:center; gap:8px; transition: filter .2s, transform .2s;
 }
 .btn-kakao:hover { filter: brightness(.96); transform: translateY(-1px); }
-.btn-kakao svg, .float-kakao svg, .mobile-bar .kakao svg { width:18px; height:18px; fill:currentColor; }
+.btn-kakao svg, .mobile-bar .kakao svg { width:18px; height:18px; fill:currentColor; }
 .cta-band .btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-.float-kakao {
-  position:fixed; right:24px; bottom:24px; z-index:90; display:inline-flex; align-items:center; gap:8px;
-  padding:13px 20px; border-radius:100px; background:#FEE500; color:#191919; font-weight:800; font-size:15px;
-  text-decoration:none; box-shadow: 0 10px 26px rgba(0,0,0,.16); transition: filter .2s;
-}
-.float-kakao:hover { filter: brightness(.96); }
 @media (max-width: 820px) {
-  .float-kakao { display:none; }
   .mobile-bar .kakao { background:#FEE500; color:#191919; gap:6px; }
 }
