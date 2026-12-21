@@ -434,6 +434,18 @@
   a.pf-thumb { display: block; }
   .pf-link { display: inline-block; margin-top: 16px; font-size: 14px; font-weight: 800; color: var(--primary); text-decoration: none; }
   .pf-link:hover { text-decoration: underline; }
+  .pf-past { margin-top: 56px; padding-top: 40px; border-top: 1px dashed var(--border); }
+  .pf-past-head { margin-bottom: 22px; }
+  .pf-past-lbl { font-size: 12px; font-weight: 800; letter-spacing: .2em; color: var(--muted); }
+  .pf-past-head h3 { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; margin: 4px 0 4px; }
+  .pf-past-head p { font-size: 14.5px; color: var(--sub); }
+  .pf-past-card { display: grid; grid-template-columns: 380px 1fr; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; }
+  .pf-past-thumb { position: relative; background: var(--bg2); }
+  .pf-past-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pf-past-thumb .badge { position: absolute; top: 14px; left: 14px; font-size: 12px; font-weight: 800; padding: 5px 11px; border-radius: 100px; }
+  .pf-past-thumb .badge.end { background: rgba(75,90,107,.85); color: #fff; }
+  .pf-past-card .pf-body { padding: 28px 30px; }
+  @media (max-width: 760px) { .pf-past-card { grid-template-columns: 1fr; } .pf-past-thumb { aspect-ratio: 4 / 3; } }
   .pf-note { margin-top: 28px; text-align: center; font-size: 14.5px; color: var(--sub); }
   .pf-note a { color: var(--primary-dk); font-weight: 800; }
 
@@ -994,6 +1006,22 @@
             <div class="pf-row r"><span class="k">결과</span><span class="v">높은 만족도로 2026년 후속 과제 예정</span></div>
           </div>
           <div class="tags"><span class="tag">접근성</span><span class="tag">멀티미디어</span><span class="tag">공공 프로젝트</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="pf-past reveal">
+      <div class="pf-past-head"><span class="pf-past-lbl">PAST PROJECT</span><h3>지난 프로젝트</h3><p>지금은 운영을 마쳤지만 직접 만들어 출시했던 서비스입니다.</p></div>
+      <article class="pf-past-card">
+        <div class="pf-past-thumb"><img src="images/pf-sinsata.webp" alt="신사타 - 24시간 실시간 사주 상담 앱 (실시간 채팅 · 시간 예약 · 안심번호 예약 전화)" loading="lazy" width="720" height="540"><span class="badge end">운영 종료</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">모바일 앱 · 실시간 상담</div>
+          <h3 class="pf-title">신사타 · 24시간 실시간 사주 상담 앱</h3>
+          <div class="pf-psr">
+            <div class="pf-row p"><span class="k">문제</span><span class="v">고객이 원하는 시간에 상담사와 연결되기 어렵고, 전화 상담 때 개인 번호가 노출되는 부담</span></div>
+            <div class="pf-row s"><span class="k">해결</span><span class="v">실시간 채팅과 24시간 시간 예약, Masking Call(안심번호) 기반 예약 전화 기능 구현</span></div>
+            <div class="pf-row r"><span class="k">결과</span><span class="v">iOS · Android 앱으로 출시해 서비스 (현재 운영 종료)</span></div>
+          </div>
+          <div class="tags"><span class="tag">iOS · Android</span><span class="tag">실시간 채팅</span><span class="tag">안심번호(Masking Call)</span><span class="tag">예약 시스템</span></div>
         </div>
       </article>
     </div>
