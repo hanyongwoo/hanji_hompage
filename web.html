@@ -34,6 +34,7 @@
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT/fonts/variable/woff2/SUIT-Variable.css" />
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/quick.css">
+<link rel="stylesheet" href="/brand.css">
 
 <!-- JSON-LD: 서비스 -->
 <script type="application/ld+json">
@@ -97,46 +98,43 @@
 </head>
 <body>
 
-<nav>
-  <a href="/" class="logo" aria-label="홈으로"><span class="mark"><img src="/favicon.svg" alt="" width="28" height="28"></span><small>HANJI Inc.</small></a>
-  <ul id="navMenu">
-    <li><a href="/ai">AI 솔루션</a></li>
-    <li><a href="/web">웹 · 앱 개발</a></li>
-    <li><a href="/gov">정부지원사업</a></li>
-    <li><a href="/shop">커머스</a></li>
-    <li><a href="/#portfolio">프로젝트</a></li>
-    <li><a href="/#contact" class="nav-cta">프로젝트 문의</a></li>
-  </ul>
-  <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
-    <span></span><span></span><span></span>
-  </button>
+<nav class="site-nav" id="siteNav">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="주식회사 한지 홈">
+      <span class="mark"><img src="/favicon.svg" alt="" width="30" height="30"></span><b>주식회사 한지</b><span class="en">HANJI Inc.</span>
+    </a>
+    <ul id="navMenu">
+      <li><a href="/ai">AI 솔루션</a></li>
+      <li><a href="/web" aria-current="page">웹 · 앱 개발</a></li>
+      <li><a href="/shop">커머스</a></li>
+      <li><a href="/gov">정부지원사업</a></li>
+      <li><a href="/#portfolio">포트폴리오</a></li>
+      <li><a href="/#company">회사 소개</a></li>
+      <li><a href="/#contact" class="nav-cta" data-cta="nav">프로젝트 문의</a></li>
+    </ul>
+    <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
 
 <!-- 빵부스러기 -->
-<div class="breadcrumb">
-  <a href="/">홈</a><span class="sep">›</span>풀스택 웹 · 홈페이지 제작
-</div>
-
-<!-- HERO -->
-<header class="page-hero">
-  <div class="eyebrow">Full-Stack Web Development</div>
-  <h1>비즈니스의 신뢰를 높이는<br><span class="accent">웹사이트와 웹 서비스</span></h1>
-  <p class="lead">
-    기업 소개부터 고객 문의 및 서비스 홍보까지 목적에 맞는 웹사이트를 구축합니다.
-    Next.js·React·Spring Boot 기반의 <strong>법인 홈페이지 제작</strong>부터 회원 · 예약 · 결제가 있는 <strong>웹 · 모바일 서비스와 플랫폼</strong>까지,
-    기획 · 개발 · 배포 · 운영을 일관된 프로젝트 관리로 수행합니다.
-  </p>
-  <div class="btns">
-    <a href="/?type=web#contact" class="btn-primary">홈페이지 · 웹 개발 상담</a>
-    <a href="/#portfolio" class="btn-ghost">포트폴리오 보기</a>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="crumb"><a href="/">홈</a><span class="sep">›</span>풀스택 웹 · 홈페이지 제작</div>
+      <p class="eyebrow">Full-Stack Web Development</p>
+      <h1 class="hero-title">비즈니스의 신뢰를 높이는<br><span class="accent">웹사이트와 웹 서비스</span></h1>
+      <p class="hero-lead">기업 홈페이지부터 회원 · 예약 · 결제가 있는 웹 · 모바일 서비스까지.<br>목적에 맞는 웹사이트와 플랫폼을 구축합니다.</p>
+      <div class="hero-actions">
+        <a href="/?type=web#contact" class="btn btn-primary">홈페이지 · 웹 개발 상담</a>
+        <a href="/#portfolio" class="btn btn-ghost">포트폴리오 보기</a>
+      </div>
+      <ul class="hero-points"><li>크몽 평점 5.0</li><li>체계적인 프로젝트 수행</li><li>지속적인 기술 지원</li></ul>
+    </div>
+    <figure class="hero-media"><picture><source type="image/avif" srcset="/images/brand/svc-web-640.avif 640w, /images/brand/svc-web-960.avif 960w, /images/brand/svc-web-1280.avif 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><source type="image/webp" srcset="/images/brand/svc-web-640.webp 640w, /images/brand/svc-web-960.webp 960w, /images/brand/svc-web-1280.webp 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><img src="/images/brand/svc-web-960.webp" alt="웹 화면과 모바일 앱 화면을 표현한 콘셉트 이미지" width="1600" height="1000" fetchpriority="high" decoding="async"></picture></figure>
   </div>
-  <div class="trust">
-    <span>크몽 평점 5.0</span>
-    <span>영업일 24시간 내 답변</span>
-    <span>계약서 · 세금계산서 발행</span>
-    <span>유지보수 · 고도화 지원</span>
-  </div>
-</header>
+</section>
 
 <!-- 무엇을 만드나 -->
 <section class="section">
@@ -148,17 +146,17 @@
   </p>
   <div class="feature-grid">
     <div class="feature-card">
-      <div class="ico">🏢</div>
+      <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M10 7h4M10 11h4M10 15h4"/></svg></div>
       <h3>법인 · 기업 홈페이지</h3>
       <p>회사 소개, 제품·서비스 안내, 문의 폼, 관리자 페이지까지. 검색 노출(SEO)과 모바일 반응형을 기본으로 갖춘 신뢰감 있는 법인 홈페이지를 제작합니다.</p>
     </div>
     <div class="feature-card accent">
-      <div class="ico">⚙️</div>
+      <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>
       <h3>자체 웹 서비스 · 플랫폼</h3>
       <p>회원·예약·정산·대시보드 등 비즈니스 로직이 있는 웹 서비스를 설계·개발합니다. 단순 페이지가 아니라 실제로 운영되는 시스템을 만듭니다.</p>
     </div>
     <div class="feature-card navy">
-      <div class="ico">🔄</div>
+      <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M3 21v-5h5"/></svg></div>
       <h3>리뉴얼 · 기능 추가</h3>
       <p>오래된 사이트의 디자인·성능 개선, 새 기능 추가, 운영 유지보수까지. 기존 코드를 이어받아 안정적으로 발전시킵니다.</p>
     </div>
@@ -264,35 +262,37 @@
 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-top">
-    <div class="footer-brand">
-      <div class="footer-logo">주식회사 한지</div>
-      <p>소프트웨어 개발과 IT 솔루션 구축을 전문으로 하는 기술 기업입니다. 웹·앱 서비스, AI 솔루션, ERP · 엔터프라이즈 시스템, 커머스와 정부지원사업 MVP 개발을 수행합니다.</p>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">주식회사 한지</div>
+        <p>소프트웨어 개발과 IT 솔루션 구축을 전문으로 하는 기술 기업입니다. 웹·앱 서비스, AI 솔루션, ERP · 엔터프라이즈 시스템, 커머스와 정부지원사업 MVP 개발을 수행합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h5>SERVICES</h5>
+        <ul>
+          <li><a href="/ai">AI 솔루션 · 업무 자동화</a></li>
+          <li><a href="/web">웹 · 앱 · 홈페이지 개발</a></li>
+          <li><a href="/gov">정부지원사업 · MVP 개발</a></li>
+          <li><a href="/shop">커머스 · 카페24 구축</a></li>
+          <li><a href="/#portfolio">포트폴리오</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>COMPANY</h5>
+        <p>
+          상호 · 주식회사 한지<br>
+          대표 · 한용우<br>
+          사업자등록번호 · 704-86-02287<br>
+          전화 · <a href="tel:+821086773480">010-8677-3480</a><br>
+          이메일 · <a href="mailto:nasms88@naver.com">nasms88@naver.com</a>
+        </p>
+      </div>
     </div>
-    <div class="footer-col">
-      <h5>SERVICES</h5>
-      <ul>
-        <li><a href="/web">풀스택 웹 개발</a></li>
-        <li><a href="/shop">쇼핑몰 · 카페24 구축</a></li>
-        <li><a href="/ai">AI 챗봇 · LLM 도입</a></li>
-        <li><a href="/gov">정부지원사업 개발</a></li>
-        <li><a href="/#portfolio">포트폴리오</a></li>
-      </ul>
+    <div class="footer-bottom">
+      <div>© 2026 주식회사 한지 (HANJI Inc.) All rights reserved.</div>
+      <div>Made with care in Korea</div>
     </div>
-    <div class="footer-col">
-      <h5>COMPANY</h5>
-      <p>
-        상호 · 주식회사 한지<br>
-        대표 · 한용우<br>
-        사업자등록번호 · 704-86-02287<br>
-        전화 · <a href="tel:+821086773480" style="color:#C7CCD3;">010-8677-3480</a><br>
-        이메일 · <a href="mailto:nasms88@naver.com" style="color:#C7CCD3;">nasms88@naver.com</a>
-      </p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <div>© 2026 주식회사 한지 (HANJI Inc.) All rights reserved.</div>
-    <div><a href="/" style="color:#6B7682;text-decoration:none;">← 메인으로</a></div>
   </div>
 </footer>
 

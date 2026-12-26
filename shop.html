@@ -34,6 +34,7 @@
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT/fonts/variable/woff2/SUIT-Variable.css" />
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/quick.css">
+<link rel="stylesheet" href="/brand.css">
 
 <script type="application/ld+json">
 {
@@ -116,40 +117,42 @@
 </head>
 <body>
 
-<nav>
-  <a href="/" class="logo" aria-label="홈으로"><span class="mark"><img src="/favicon.svg" alt="" width="28" height="28"></span><small>HANJI Inc.</small></a>
-  <ul id="navMenu">
-    <li><a href="/ai">AI 솔루션</a></li>
-    <li><a href="/web">웹 · 앱 개발</a></li>
-    <li><a href="/gov">정부지원사업</a></li>
-    <li><a href="/shop">커머스</a></li>
-    <li><a href="/#portfolio">프로젝트</a></li>
-    <li><a href="/#contact" class="nav-cta">프로젝트 문의</a></li>
-  </ul>
-  <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
-    <span></span><span></span><span></span>
-  </button>
+<nav class="site-nav" id="siteNav">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="주식회사 한지 홈">
+      <span class="mark"><img src="/favicon.svg" alt="" width="30" height="30"></span><b>주식회사 한지</b><span class="en">HANJI Inc.</span>
+    </a>
+    <ul id="navMenu">
+      <li><a href="/ai">AI 솔루션</a></li>
+      <li><a href="/web">웹 · 앱 개발</a></li>
+      <li><a href="/shop" aria-current="page">커머스</a></li>
+      <li><a href="/gov">정부지원사업</a></li>
+      <li><a href="/#portfolio">포트폴리오</a></li>
+      <li><a href="/#company">회사 소개</a></li>
+      <li><a href="/#contact" class="nav-cta" data-cta="nav">프로젝트 문의</a></li>
+    </ul>
+    <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
 
-<div class="breadcrumb">
-  <a href="/">홈</a><span class="sep">›</span>쇼핑몰 · 카페24 구축
-</div>
-
-<header class="page-hero">
-  <div class="eyebrow">E-Commerce · Cafe24</div>
-  <h1>판매와 운영을 고려한<br><span class="accent">커머스 구축</span></h1>
-  <p class="lead">상품, 주문, 결제, 운영 기능 및 필요한 외부 시스템 연동을 검토해 비즈니스에 맞는 커머스 환경을 구축합니다. <strong>카페24 디자인 · 기능 커스터마이징</strong>, Next.js 기반 <strong>자체 쇼핑몰 구축</strong>, PG 결제와 ERP · 물류 연동까지 지원합니다.</p>
-  <div class="btns">
-    <a href="/?type=shop#contact" class="btn-primary">커머스 구축 상담하기</a>
-    <a href="/#portfolio" class="btn-ghost">포트폴리오 보기</a>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="crumb"><a href="/">홈</a><span class="sep">›</span>쇼핑몰 · 카페24 구축</div>
+      <p class="eyebrow">E-Commerce · Cafe24</p>
+      <h1 class="hero-title">판매와 운영을 고려한<br><span class="accent">커머스 구축</span></h1>
+      <p class="hero-lead">카페24 커스터마이징부터 자체 쇼핑몰, 결제 · 물류 연동까지.<br>판매와 운영을 함께 고려한 커머스를 구축합니다.</p>
+      <div class="hero-actions">
+        <a href="/?type=shop#contact" class="btn btn-primary">커머스 구축 상담하기</a>
+        <a href="/#portfolio" class="btn btn-ghost">포트폴리오 보기</a>
+      </div>
+      <ul class="hero-points"><li>크몽 평점 5.0</li><li>체계적인 프로젝트 수행</li><li>지속적인 기술 지원</li></ul>
+    </div>
+    <figure class="hero-media"><picture><source type="image/avif" srcset="/images/brand/svc-commerce-640.avif 640w, /images/brand/svc-commerce-960.avif 960w, /images/brand/svc-commerce-1280.avif 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><source type="image/webp" srcset="/images/brand/svc-commerce-640.webp 640w, /images/brand/svc-commerce-960.webp 960w, /images/brand/svc-commerce-1280.webp 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><img src="/images/brand/svc-commerce-960.webp" alt="상품, 결제, 배송 흐름을 표현한 콘셉트 이미지" width="1600" height="1000" fetchpriority="high" decoding="async"></picture></figure>
   </div>
-  <div class="trust">
-    <span>크몽 평점 5.0</span>
-    <span>영업일 24시간 내 답변</span>
-    <span>계약서 · 세금계산서 발행</span>
-    <span>유지보수 · 고도화 지원</span>
-  </div>
-</header>
+</section>
 
 <section class="section">
   <div class="section-label">WHAT WE BUILD</div>
@@ -157,17 +160,17 @@
   <p class="section-intro">이미 운영 중인 몰의 개선부터 새로운 D2C 브랜드몰까지, 상황에 맞는 방식을 제안합니다.</p>
   <div class="feature-grid">
     <div class="feature-card ">
-      <div class="ico">🛍️</div>
+      <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
       <h3>카페24 커스터마이징</h3>
       <p>스킨 디자인 수정, 상세페이지 · 메인 개편, 카페24 앱 · API를 활용한 기능 추가까지. 운영 중인 몰을 멈추지 않고 개선합니다.</p>
     </div>
     <div class="feature-card accent">
-      <div class="ico">🏬</div>
+      <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg></div>
       <h3>자체 쇼핑몰 · D2C 플랫폼</h3>
       <p>플랫폼 제약 없이 브랜드에 맞춘 자체 몰을 Next.js 풀스택으로 구축합니다. 회원 · 정기구독 · 다국어 · 관리자까지 설계합니다.</p>
     </div>
     <div class="feature-card navy">
-      <div class="ico">🔗</div>
+      <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div>
       <h3>결제 · 외부 시스템 연동</h3>
       <p>PortOne · 토스페이먼츠 · 카카오페이 · 네이버페이 결제, 샤방넷 등 주문 수집, ERP · 물류 연동과 매출 집계 자동화까지 연결합니다.</p>
     </div>
@@ -277,35 +280,37 @@
 </section>
 
 <footer>
-  <div class="footer-top">
-    <div class="footer-brand">
-      <div class="footer-logo">주식회사 한지</div>
-      <p>소프트웨어 개발과 IT 솔루션 구축을 전문으로 하는 기술 기업입니다. 웹·앱 서비스, AI 솔루션, ERP · 엔터프라이즈 시스템, 커머스와 정부지원사업 MVP 개발을 수행합니다.</p>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">주식회사 한지</div>
+        <p>소프트웨어 개발과 IT 솔루션 구축을 전문으로 하는 기술 기업입니다. 웹·앱 서비스, AI 솔루션, ERP · 엔터프라이즈 시스템, 커머스와 정부지원사업 MVP 개발을 수행합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h5>SERVICES</h5>
+        <ul>
+          <li><a href="/ai">AI 솔루션 · 업무 자동화</a></li>
+          <li><a href="/web">웹 · 앱 · 홈페이지 개발</a></li>
+          <li><a href="/gov">정부지원사업 · MVP 개발</a></li>
+          <li><a href="/shop">커머스 · 카페24 구축</a></li>
+          <li><a href="/#portfolio">포트폴리오</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>COMPANY</h5>
+        <p>
+          상호 · 주식회사 한지<br>
+          대표 · 한용우<br>
+          사업자등록번호 · 704-86-02287<br>
+          전화 · <a href="tel:+821086773480">010-8677-3480</a><br>
+          이메일 · <a href="mailto:nasms88@naver.com">nasms88@naver.com</a>
+        </p>
+      </div>
     </div>
-    <div class="footer-col">
-      <h5>SERVICES</h5>
-      <ul>
-        <li><a href="/web">홈페이지 · 웹 개발</a></li>
-        <li><a href="/shop">쇼핑몰 · 카페24 구축</a></li>
-        <li><a href="/ai">AI 챗봇 · LLM 도입</a></li>
-        <li><a href="/gov">정부지원사업 개발</a></li>
-        <li><a href="/#portfolio">포트폴리오</a></li>
-      </ul>
+    <div class="footer-bottom">
+      <div>© 2026 주식회사 한지 (HANJI Inc.) All rights reserved.</div>
+      <div>Made with care in Korea</div>
     </div>
-    <div class="footer-col">
-      <h5>COMPANY</h5>
-      <p>
-        상호 · 주식회사 한지<br>
-        대표 · 한용우<br>
-        사업자등록번호 · 704-86-02287<br>
-        전화 · <a href="tel:+821086773480" style="color:#C7CCD3;">010-8677-3480</a><br>
-        이메일 · <a href="mailto:nasms88@naver.com" style="color:#C7CCD3;">nasms88@naver.com</a>
-      </p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <div>© 2026 주식회사 한지 (HANJI Inc.) All rights reserved.</div>
-    <div><a href="/" style="color:#6B7682;text-decoration:none;">← 메인으로</a></div>
   </div>
 </footer>
 

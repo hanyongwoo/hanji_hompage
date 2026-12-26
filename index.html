@@ -370,7 +370,7 @@
   }
   .founder-quote .avatar { width: 56px; height: 56px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-size: 22px; font-weight: 900; flex-shrink: 0; }
   .founder-quote p { font-size: 17px; line-height: 1.75; font-weight: 600; }
-  .founder-quote p em { font-style: normal; color: #8FD3BF; }
+  .founder-quote p em { font-style: normal; color: var(--mint); }
   .founder-quote .who { font-size: 13.5px; color: #9AA8A4; margin-top: 6px; font-weight: 600; }
 
   /* ── SERVICES ── */
@@ -391,7 +391,7 @@
   .service-card .more { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; font-size: 14px; font-weight: 800; color: var(--primary); text-decoration: none; }
   .service-card .more .ico { width: 16px; height: 16px; transition: transform .2s; }
   .service-card .more:hover .ico { transform: translateX(3px); }
-  .service-card .badge-pop { position: absolute; top: 18px; right: 18px; font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 100px; background: var(--accent-lt); color: #8C6B42; }
+  .service-card .badge-pop { position: absolute; top: 18px; right: 18px; font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 100px; background: var(--accent-lt); color: var(--brand-700); }
 
   /* ── 고객군 (ENTERPRISE · STARTUP · BUSINESS) ── */
   .aud-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 48px; }
@@ -419,7 +419,7 @@
   .ops > p { font-size: 14.5px; color: #A9B6B2; margin-bottom: 18px; }
   .ops ul { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 28px; }
   .ops li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.6; }
-  .ops li .ico { color: #8FD3BF; width: 18px; height: 18px; margin-top: 3px; stroke-width: 2.6; }
+  .ops li .ico { color: var(--mint); width: 18px; height: 18px; margin-top: 3px; stroke-width: 2.6; }
   .ops .ops-note { margin-top: 16px; font-size: 13px; color: #7F8E8A; }
 
   /* ── 맞춤 견적 안내 ── */
@@ -427,48 +427,24 @@
   .quote-band h3 { font-size: clamp(22px, 2.4vw, 28px); font-weight: 800; letter-spacing: -0.035em; margin-bottom: 8px; }
   .quote-band p { font-size: 15.5px; color: var(--sub); line-height: 1.85; max-width: 680px; }
   .gov-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: -8px 0 22px; }
-  .gov-tags span { font-size: 12.5px; font-weight: 700; padding: 4px 10px; border-radius: 100px; background: var(--surface); color: #8C6B42; border: 1px solid #EADBC4; }
+  .gov-tags span { font-size: 12.5px; font-weight: 700; padding: 4px 10px; border-radius: 100px; background: var(--surface); color: var(--brand-700); border: 1px solid var(--line-1); }
   .career-note { margin-top: 26px; font-size: 13.5px; color: var(--muted); line-height: 1.8; padding: 14px 16px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); }
-  .gov-only { display: none; padding: 20px 20px 4px; margin-bottom: 20px; border-radius: 12px; background: var(--accent-lt); border: 1px solid #EADBC4; }
+  .gov-only { display: none; padding: 20px 20px 4px; margin-bottom: 20px; border-radius: 12px; background: var(--accent-lt); border: 1px solid var(--line-1); }
   .gov-only.on { display: block; }
-  .gov-only .g-title { font-size: 14px; font-weight: 800; color: #8C6B42; margin-bottom: 14px; }
+  .gov-only .g-title { font-size: 14px; font-weight: 800; color: var(--brand-700); margin-bottom: 14px; }
 
   .hero-eyebrow { font-size: 13px; font-weight: 800; color: var(--primary); letter-spacing: .2em; margin-bottom: 14px; }
   .about-intro { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: start; margin-bottom: 56px; }
   .about-intro .section-title { margin-bottom: 0; }
   .about-intro p { font-size: 16.5px; color: var(--sub); line-height: 1.9; margin-bottom: 12px; }
-  .ops ul.ops-terms li .ico { color: #8FD3BF; }
+  .ops ul.ops-terms li .ico { color: var(--mint); }
 
-  /* ── HERO (다크 · 브랜드 이미지) ── */
-  #hero.hero-dark { position: relative; overflow: hidden; background: #07163B; padding: 104px 0 136px; color: #fff; }
-  .hero-media { position: absolute; top: 0; right: 0; height: 100%; width: 64%; }
-  @media (max-width: 1240px) and (min-width: 901px) { .hero-media { width: 52%; } #hero .hero-media img { object-position: 64% center; } .hero-copy { max-width: 560px; } }
-  .hero-media picture, .hero-media img { display: block; width: 100%; height: 100%; }
-  .hero-media img { object-fit: cover; object-position: right center; }
-  .hero-media::after { content: ''; position: absolute; inset: 0 auto 0 0; width: 30%; background: linear-gradient(90deg, #07163B, rgba(7,22,59,0)); }
-  #hero.hero-dark::before { content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-    background: linear-gradient(90deg, rgba(7,22,59,.92) 0%, rgba(7,22,59,.75) 34%, rgba(7,22,59,.25) 52%, rgba(7,22,59,0) 64%); }
-  .hero-inner { position: relative; z-index: 2; }
-  .hero-copy { max-width: 610px; }
-  .hero-dark .hero-eyebrow { color: #8FD3BF; }
-  .hero-dark .hero-title { color: #fff; }
-  .hero-dark .hero-title .hl { color: #8FD3BF; }
-  .hero-dark .hero-title .hl::after { background: rgba(143,211,191,.16); }
-  .hero-dark .hero-desc { color: #C9D3E0; }
-  .hero-dark .hero-desc strong { color: #fff; }
-  .hero-dark .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.38); }
-  .hero-dark .btn-ghost:hover { border-color: #fff; color: #fff; }
-  .hero-dark .hero-checks span { color: #C9D3E0; }
-  .hero-dark .hero-checks .ico { color: #8FD3BF; }
-  .hero-dark .hero-gov { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.2); color: #fff; }
-  .hero-dark .hero-gov:hover { border-color: rgba(255,255,255,.5); }
-  .hero-dark .hero-gov .ico { color: #fff; }
   #quick { padding: 0; position: relative; z-index: 3; margin-top: -64px; }
   .quick-card.wide { display: grid; grid-template-columns: 260px 1fr; gap: 14px 32px; align-items: center; padding: 28px 30px; }
   .quick-card.wide .qc-sub { margin-bottom: 0; }
   .quick-card.wide .qc-options { grid-template-columns: repeat(3, 1fr); }
   .quick-card.wide .qc-foot { grid-column: 1 / -1; margin-top: 4px; }
-  #proof { margin-top: 56px; }
+
 
   /* ── 서비스 대표 카드 (이미지) ── */
   .services-grid { grid-template-columns: repeat(6, 1fr); }
@@ -480,21 +456,62 @@
   .service-card.feat:hover .s-media img { transform: scale(1.03); }
   .service-card.feat .badge-pop { z-index: 1; }
 
+  /* ── 포트폴리오 카드 그리드 · 상세 모달 ── */
+  #portfolio .pf-grid { grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .pf-card { cursor: pointer; border-radius: 16px; }
+  .pf-card:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+  .pf-thumb { aspect-ratio: 16 / 10; border-bottom: 1px solid var(--border); }
+  .pf-thumb img { object-position: top center; }
+  .pf-body { padding: 20px 22px 20px; }
+  .pf-cat { font-size: 12px; margin-bottom: 6px; }
+  .pf-title { font-size: 18px; line-height: 1.4; margin-bottom: 8px; }
+  .pf-sum { font-size: 14.5px; line-height: 1.65; color: var(--sub); margin: 0; flex: 1; }
+  .pf-body > .tags { margin-top: 14px; }
+  .tag.more { background: transparent; border: 1px dashed var(--border); }
+  .pf-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; }
+  .pf-no { font-weight: 800; letter-spacing: .08em; color: var(--muted, #9AA3A0); font-size: 11.5px; }
+  .pf-more { font-weight: 800; color: var(--primary); }
+  .pf-card:hover .pf-more span { display: inline-block; transform: translateX(3px); transition: transform .2s; }
+  .pf-filter .cnt { margin-left: 5px; font-size: 12px; opacity: .6; }
+  .pf-modal { margin: auto; border: 0; padding: 0; border-radius: 20px; width: min(880px, calc(100vw - 32px)); max-height: calc(100vh - 48px); overflow: auto; box-shadow: 0 30px 80px rgba(0,0,0,.3); background: var(--surface); color: var(--text); }
+  .pf-modal::backdrop { background: rgba(10,18,30,.62); backdrop-filter: blur(3px); }
+  .pfm-inner { position: relative; }
+  .pfm-close:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  .pfm-close { position: sticky; top: 12px; float: right; margin: 12px 12px -52px 0; z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(18,32,28,.78); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; }
+  .pfm-media { aspect-ratio: 16 / 9; background: var(--bg2); overflow: hidden; }
+  .pfm-media img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+  .pfm-media .badge { display: none; }
+  .pfm-body { padding: 28px 32px 32px; }
+  .pfm-title { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; margin: 0 0 8px; }
+  .pfm-sum { color: var(--sub); font-size: 15.5px; line-height: 1.7; margin: 0 0 22px; }
+  .pfm-detail .pf-psr { gap: 12px; }
+  .pfm-detail .pf-row { grid-template-columns: 56px 1fr; font-size: 15px; }
+  .pfm-cta { margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--border); }
+  body.pf-lock { overflow: hidden; }
+  @media (max-width: 1080px) { #portfolio .pf-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 760px) {
+    #portfolio .pf-grid { grid-template-columns: 1fr; }
+    .pf-modal { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; margin: 0; }
+    .pfm-body { padding: 22px 20px 28px; }
+    .pfm-title { font-size: 21px; }
+    .pfm-detail .pf-row { grid-template-columns: 50px 1fr; font-size: 14.5px; }
+  }
+
   /* ── HERO GOV LINK ── */
-  .hero-gov { display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; font-size: 14.5px; font-weight: 700; color: var(--text); text-decoration: none; padding: 10px 14px 10px 10px; border-radius: 10px; background: var(--accent-lt); border: 1px solid #EADBC4; transition: border-color .2s; }
+  .hero-gov { display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; font-size: 14.5px; font-weight: 700; color: var(--text); text-decoration: none; padding: 10px 14px 10px 10px; border-radius: 10px; background: var(--accent-lt); border: 1px solid var(--line-1); transition: border-color .2s; }
   .hero-gov:hover { border-color: var(--accent); }
   .hero-gov .tag-new { background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 100px; white-space: nowrap; }
-  .hero-gov .ico { width: 16px; height: 16px; color: #8C6B42; }
+  .hero-gov .ico { width: 16px; height: 16px; color: var(--brand-700); }
 
   /* ── GOV BAND ── */
   #gov-band { padding: 72px 0 0; }
-  .gov-box { display: grid; grid-template-columns: 1fr 1.1fr; gap: 44px; align-items: center; padding: 44px 44px; border-radius: 20px; background: var(--accent-lt); border: 1px solid #EADBC4; }
-  .gov-box .section-label { color: #8C6B42; }
-  .gov-box .section-label::before { background: #8C6B42; }
+  .gov-box { display: grid; grid-template-columns: 1fr 1.1fr; gap: 44px; align-items: center; padding: 44px 44px; border-radius: 20px; background: var(--accent-lt); border: 1px solid var(--line-1); }
+  .gov-box .section-label { color: var(--brand-700); }
+  .gov-box .section-label::before { background: var(--brand-700); }
   .gov-text h2 { font-size: clamp(24px, 2.8vw, 32px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.35; margin-bottom: 14px; }
   .gov-text p { font-size: 15.5px; color: var(--sub); line-height: 1.85; margin-bottom: 24px; }
   .gov-points { list-style: none; display: grid; gap: 12px; }
-  .gov-points li { background: var(--surface); border-radius: 12px; padding: 18px 20px; border: 1px solid #EFE4D3; }
+  .gov-points li { background: var(--surface); border-radius: 12px; padding: 18px 20px; border: 1px solid var(--line-1); }
   .gov-points b { display: block; font-size: 16px; font-weight: 800; margin-bottom: 2px; }
   .gov-points span { font-size: 14px; color: var(--sub); line-height: 1.7; }
 
@@ -522,7 +539,7 @@
   .pf-row.s .k { background: var(--navy-lt); color: var(--navy); }
   .pf-row.r .k { background: var(--primary-lt); color: var(--primary-dk); }
   .pf-row.r .v { color: var(--text); font-weight: 700; }
-  .pf-row.i .k { background: var(--accent-lt); color: #8C6B42; }
+  .pf-row.i .k { background: var(--accent-lt); color: var(--brand-700); }
   .pf-row.c .k { background: #EEF0F7; color: #4A5577; }
   a.pf-thumb { display: block; }
   .pf-link { display: inline-block; margin-top: 16px; font-size: 14px; font-weight: 800; color: var(--primary); text-decoration: none; }
@@ -532,10 +549,10 @@
 
   /* ── REVIEWS ── */
   #reviews { background: var(--ink); color: #E6ECEA; }
-  #reviews .section-label { color: #8FD3BF; }
-  #reviews .section-label::before { background: #8FD3BF; }
+  #reviews .section-label { color: var(--mint); }
+  #reviews .section-label::before { background: var(--mint); }
   #reviews .section-title { color: #fff; }
-  #reviews .section-title em { color: #8FD3BF; }
+  #reviews .section-title em { color: var(--mint); }
   #reviews .section-intro { color: #A9B6B2; }
   .rv-summary { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; padding: 22px 26px; border-radius: var(--radius); background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); margin-bottom: 26px; }
   .rv-score { font-size: 44px; font-weight: 900; color: #fff; letter-spacing: -0.04em; line-height: 1; }
@@ -543,7 +560,7 @@
   .rv-stars svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
   .rv-summary .meta { font-size: 14px; color: #A9B6B2; }
   .rv-summary .meta b { color: #fff; }
-  .rv-summary a { margin-left: auto; color: #8FD3BF; font-weight: 800; font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .rv-summary a { margin-left: auto; color: var(--mint); font-weight: 800; font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
   .rv-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
   .rv-card { grid-column: span 2; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); border-radius: var(--radius); padding: 26px 24px; display: flex; flex-direction: column; }
   .rv-card.big { grid-column: span 3; }
@@ -552,7 +569,7 @@
   .rv-card.big blockquote { font-size: 16px; }
   .rv-card blockquote mark { background: rgba(143,211,191,.18); color: #fff; padding: 0 3px; border-radius: 3px; }
   .rv-who { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #9AA8A4; }
-  .rv-who .av { width: 34px; height: 34px; border-radius: 50%; background: rgba(143,211,191,.18); color: #8FD3BF; display: grid; place-items: center; font-weight: 900; font-size: 14px; }
+  .rv-who .av { width: 34px; height: 34px; border-radius: 50%; background: rgba(143,211,191,.18); color: var(--mint); display: grid; place-items: center; font-weight: 900; font-size: 14px; }
   .rv-who b { color: #fff; font-size: 14px; display: block; }
   .rv-src { margin-top: 22px; text-align: center; font-size: 13px; color: #7F8E8A; }
 
@@ -752,12 +769,6 @@
     .wrap { padding: 0 20px; }
     section { padding: 76px 0; }
     #hero { padding: 44px 0 64px; }
-    #hero.hero-dark { padding: 44px 0 0; display: flex; flex-direction: column; }
-    #hero.hero-dark::before { display: none; }
-    .hero-media { position: relative; order: 2; margin-top: 36px; aspect-ratio: 4 / 3; height: auto; width: 100%; }
-    .hero-media::after { display: none; }
-    .hero-media img { object-position: 78% center; }
-    .hero-media::before { content: ''; position: absolute; inset: 0 0 auto; height: 22%; background: linear-gradient(#07163B, rgba(7,22,59,0)); z-index: 1; }
     #quick { margin-top: -40px; }
     .quick-card.wide .qc-options { grid-template-columns: 1fr 1fr; }
     #proof { margin-top: 40px; }
@@ -802,6 +813,7 @@
     .mobile-bar .ico { width: 18px; height: 18px; }
   }
 </style>
+<link rel="stylesheet" href="/brand.css">
 </head>
 <body>
 
@@ -837,11 +849,13 @@
       <span class="mark"><img src="/favicon.svg" alt="" width="30" height="30"></span><b>주식회사 한지</b><span class="en">HANJI Inc.</span>
     </a>
     <ul id="navMenu">
-      <li><a href="#services">서비스</a></li>
-      <li><a href="#portfolio">포트폴리오</a></li>
+      <li><a href="/ai">AI 솔루션</a></li>
+      <li><a href="/web">웹 · 앱 개발</a></li>
+      <li><a href="/shop">커머스</a></li>
       <li><a href="/gov">정부지원사업</a></li>
-      <li><a href="#company">회사 소개</a></li>
-      <li><a href="#contact" class="nav-cta" data-cta="nav">프로젝트 문의</a></li>
+      <li><a href="/#portfolio">포트폴리오</a></li>
+      <li><a href="/#company">회사 소개</a></li>
+      <li><a href="/#contact" class="nav-cta" data-cta="nav">프로젝트 문의</a></li>
     </ul>
     <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
       <span></span><span></span><span></span>
@@ -851,61 +865,22 @@
 
 <main>
 <!-- HERO -->
-<section id="hero" class="hero-dark">
-  <div class="hero-media"><picture><source type="image/avif" srcset="/images/brand/hero-main-640.avif 640w, /images/brand/hero-main-1024.avif 1024w, /images/brand/hero-main-1600.avif 1600w" sizes="(max-width: 900px) 100vw, 75vw"><source type="image/webp" srcset="/images/brand/hero-main-640.webp 640w, /images/brand/hero-main-1024.webp 1024w, /images/brand/hero-main-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 75vw"><img src="/images/brand/hero-main-1600.webp" alt="데이터와 AI, 서버가 연결된 기술 구조의 콘셉트 이미지" width="1672" height="941" fetchpriority="high" decoding="async"></picture></div>
-  <div class="wrap hero-inner">
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
     <div class="hero-copy">
-      <a class="hero-badge" href="#reviews">
-        <span class="pill">크몽</span>
-        <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
-        <span><b>평점 5.0</b> · 실제 의뢰 고객 후기</span>
-      </a>
-      <div class="hero-eyebrow">YOUR BUSINESS, OUR TECHNOLOGY</div>
+      <p class="eyebrow">YOUR BUSINESS, OUR TECHNOLOGY</p>
       <h1 class="hero-title">
         비즈니스의 가능성을<br>
-        <span class="hl">기술로 실현합니다.</span>
+        <span class="accent">기술로 실현합니다.</span>
       </h1>
-      <p class="hero-desc">
-        기술 리더십의 엔터프라이즈 프로젝트 경험과 검증된 기술력을 바탕으로 고객의 비즈니스에 최적화된 디지털 솔루션을 제공합니다.
-        <strong>웹·앱 서비스부터 AI 솔루션, 커머스 플랫폼, 엔터프라이즈 시스템까지.</strong>
-        기획부터 개발, 운영 및 고도화까지 함께하는 기술 파트너입니다.
-      </p>
-      <div class="hero-btns">
-        <a href="#contact" class="btn btn-primary" data-cta="hero">프로젝트 상담하기 <svg class="ico arrow"><use href="#i-arrow"/></svg></a>
-        <a href="#portfolio" class="btn btn-ghost">포트폴리오 보기</a>
+      <p class="hero-lead">AI, 웹·앱, 기업 시스템까지.<br>기획부터 운영까지 함께하는 기술 파트너입니다.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary" data-cta="hero">프로젝트 상담하기</a>
+        <a href="#portfolio" class="btn btn-ghost" data-cta="hero-portfolio">포트폴리오 보기</a>
       </div>
-      <div class="hero-checks">
-        <span><svg class="ico"><use href="#i-check"/></svg>기능별 항목 견적</span>
-        <span><svg class="ico"><use href="#i-check"/></svg>진행 상황 공유</span>
-        <span><svg class="ico"><use href="#i-check"/></svg>유지보수 · 고도화 지원</span>
-        <span><svg class="ico"><use href="#i-check"/></svg>법인 계약 · 세금계산서</span>
-      </div>
-      <a class="hero-gov" href="/gov"><span class="tag-new">정부지원사업</span>창업 준비부터 MVP 개발, 사업화까지 개발 안내 <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <ul class="hero-points"><li>크몽 평점 5.0</li><li>체계적인 프로젝트 수행</li><li>지속적인 기술 지원</li></ul>
     </div>
-  </div>
-</section>
-
-<!-- QUICK START -->
-<section id="quick" aria-label="빠른 문의">
-  <div class="wrap">
-  <aside class="quick-card wide" aria-labelledby="qcTitle">
-        <div class="qc-head"><div class="qc-eyebrow">QUICK START</div>
-        <h2 id="qcTitle">어떤 프로젝트를 준비 중이신가요?</h2>
-        <p class="qc-sub">선택하시면 바로 문의 양식으로 이어집니다.</p></div>
-        <div class="qc-options">
-          <button type="button" class="qc-opt" data-type="AI 솔루션 · 자동화"><svg class="ico"><use href="#i-spark"/></svg>AI 솔루션 · 자동화</button>
-          <button type="button" class="qc-opt" data-type="기업 시스템 · ERP"><svg class="ico"><use href="#i-building"/></svg>기업 시스템 · ERP</button>
-          <button type="button" class="qc-opt" data-type="웹 · 앱 플랫폼"><svg class="ico"><use href="#i-globe"/></svg>웹 · 앱 플랫폼</button>
-          <button type="button" class="qc-opt" data-type="정부지원사업 · MVP"><svg class="ico"><use href="#i-rocket"/></svg>정부지원사업 · MVP</button>
-          <button type="button" class="qc-opt" data-type="홈페이지 · 쇼핑몰"><svg class="ico"><use href="#i-cart"/></svg>홈페이지 · 쇼핑몰</button>
-          <button type="button" class="qc-opt" data-type="유지보수 · 고도화"><svg class="ico"><use href="#i-refresh"/></svg>유지보수 · 고도화</button>
-        </div>
-        <div class="qc-foot">
-          <span class="dot" aria-hidden="true"></span>
-          <span>평일 07–22시 · 전화 · <a class="qc-kakao" href="https://pf.kakao.com/_xaxokDX/chat" target="_blank" rel="noopener" data-cta="hero-kakao">카톡 상담</a></span>
-          <a href="tel:+821086773480" data-cta="hero-call">010-8677-3480</a>
-        </div>
-      </aside>
+    <figure class="hero-media"><picture><source type="image/avif" srcset="/images/brand/hero-main-640.avif 640w, /images/brand/hero-main-960.avif 960w, /images/brand/hero-main-1280.avif 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><source type="image/webp" srcset="/images/brand/hero-main-640.webp 640w, /images/brand/hero-main-960.webp 960w, /images/brand/hero-main-1280.webp 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><img src="/images/brand/hero-main-960.webp" alt="AI 코어를 중심으로 데이터베이스, 웹 · 앱, 대시보드가 연결된 시스템 구조 콘셉트 이미지" width="1600" height="1000" fetchpriority="high" decoding="async"></picture></figure>
   </div>
 </section>
 
@@ -957,62 +932,65 @@
       </div>
     </div>
     <div class="services-grid">
-      <article class="service-card feat reveal">
-        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/service-ai-640.avif 640w, /images/brand/service-ai-960.avif 960w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 50vw, 560px"><source type="image/webp" srcset="/images/brand/service-ai-640.webp 640w, /images/brand/service-ai-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 50vw, 560px"><img src="/images/brand/service-ai-960.webp" alt="연결된 유리 모듈과 AI 연산 코어를 표현한 콘셉트 이미지" width="1672" height="941" loading="lazy" decoding="async"></picture></div>
-        <div class="s-ico"><svg class="ico"><use href="#i-spark"/></svg></div>
-        <div class="s-no">01</div>
+      <article class="service-card reveal">
+        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/svc-ai-640.avif 640w, /images/brand/svc-ai-960.avif 960w, /images/brand/svc-ai-1280.avif 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><source type="image/webp" srcset="/images/brand/svc-ai-640.webp 640w, /images/brand/svc-ai-960.webp 960w, /images/brand/svc-ai-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><img src="/images/brand/svc-ai-960.webp" alt="AI 연산 코어와 연결된 모듈을 표현한 콘셉트 이미지" width="1600" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="s-body">
         <h3>AI 솔루션 및 지능형 업무 자동화</h3>
         <div class="for">고객 응대, 사내 지식 검색, 반복 업무 자동화</div>
         <p>생성형 AI, LLM, AI 서비스 연동 및 업무 자동화를 통해 비즈니스의 생산성을 높이는 솔루션을 구축합니다. Claude · OpenAI 기반 챗봇과 사내 문서 RAG 검색도 기존 시스템과 연결해 만듭니다.</p>
         <div class="tags"><span class="tag">Claude API</span><span class="tag">OpenAI</span><span class="tag">RAG</span><span class="tag">LangChain</span></div>
         <a class="more" href="/ai">AI 솔루션 자세히 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
       </article>
-      <article class="service-card feat reveal">
-        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/service-enterprise-640.avif 640w, /images/brand/service-enterprise-960.avif 960w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 50vw, 560px"><source type="image/webp" srcset="/images/brand/service-enterprise-640.webp 640w, /images/brand/service-enterprise-960.webp 960w" sizes="(max-width: 760px) 100vw, (max-width: 1080px) 50vw, 560px"><img src="/images/brand/service-enterprise-960.webp" alt="서버와 데이터 및 업무 시스템 연결을 표현한 콘셉트 이미지" width="1672" height="941" loading="lazy" decoding="async"></picture></div>
-        <div class="s-ico"><svg class="ico"><use href="#i-building"/></svg></div>
-        <div class="s-no">02</div>
+      <article class="service-card reveal">
+        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/svc-erp-640.avif 640w, /images/brand/svc-erp-960.avif 960w, /images/brand/svc-erp-1280.avif 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><source type="image/webp" srcset="/images/brand/svc-erp-640.webp 640w, /images/brand/svc-erp-960.webp 960w, /images/brand/svc-erp-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><img src="/images/brand/svc-erp-960.webp" alt="서버와 데이터베이스, 업무 시스템 연결을 표현한 콘셉트 이미지" width="1600" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="s-body">
         <h3>엔터프라이즈 시스템 및 ERP</h3>
         <div class="for">ERP · 백오피스, 주문 · 정산 · 재고 등 업무 시스템</div>
         <p>ERP, 기업 내부 시스템, B2B 플랫폼 및 업무 시스템을 개발하고 고도화합니다. 요구사항 정의와 데이터 설계부터 권한 관리, 집계, 외부 시스템 연동까지 업무 흐름에 맞춰 구축합니다.</p>
         <div class="tags"><span class="tag">ERP</span><span class="tag">Spring Boot</span><span class="tag">RPA</span><span class="tag">PostgreSQL</span></div>
         <a class="more" href="#contact" data-type="기업 시스템 · ERP">기업 시스템 문의하기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
       </article>
       <article class="service-card reveal">
-        <span class="badge-pop">문의 많음</span>
-        <div class="s-ico"><svg class="ico"><use href="#i-globe"/></svg></div>
-        <div class="s-no">03</div>
+        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/svc-web-640.avif 640w, /images/brand/svc-web-960.avif 960w, /images/brand/svc-web-1280.avif 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><source type="image/webp" srcset="/images/brand/svc-web-640.webp 640w, /images/brand/svc-web-960.webp 960w, /images/brand/svc-web-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><img src="/images/brand/svc-web-960.webp" alt="웹 화면과 모바일 앱 화면을 표현한 콘셉트 이미지" width="1600" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="s-body">
         <h3>웹·앱 및 비즈니스 플랫폼</h3>
         <div class="for">회원 · 예약 · 결제가 있는 서비스, 모바일 앱, 기업 홈페이지</div>
         <p>사용자 경험과 비즈니스 요구사항을 고려한 맞춤형 웹·모바일 서비스 및 중개 플랫폼을 구축합니다. 검색 노출과 모바일 대응을 갖춘 기업 홈페이지 제작도 함께합니다.</p>
         <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">iOS · Android</span></div>
         <a class="more" href="/web">웹 · 홈페이지 개발 자세히 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
       </article>
       <article class="service-card reveal">
-        <div class="s-ico"><svg class="ico"><use href="#i-rocket"/></svg></div>
-        <div class="s-no">04</div>
+        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/svc-gov-640.avif 640w, /images/brand/svc-gov-960.avif 960w, /images/brand/svc-gov-1280.avif 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><source type="image/webp" srcset="/images/brand/svc-gov-640.webp 640w, /images/brand/svc-gov-960.webp 960w, /images/brand/svc-gov-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><img src="/images/brand/svc-gov-960.webp" alt="단계별 성장과 일정을 표현한 콘셉트 이미지" width="1600" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="s-body">
         <h3>스타트업 MVP 및 사업화 개발</h3>
         <div class="for">정부지원사업, 아이디어 검증, 후속 고도화</div>
         <p>핵심 아이디어 검증부터 실제 고객을 위한 사업화 서비스 구축까지 성장 단계에 맞춘 개발을 지원합니다. 정부지원사업 일정과 증빙이 필요한 프로젝트도 상담할 수 있습니다.</p>
         <div class="tags"><span class="tag">MVP</span><span class="tag">정부지원사업</span><span class="tag">사업화</span></div>
         <a class="more" href="/gov">정부지원사업 개발 안내 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
       </article>
       <article class="service-card reveal">
-        <div class="s-ico"><svg class="ico"><use href="#i-cart"/></svg></div>
-        <div class="s-no">05</div>
+        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/svc-commerce-640.avif 640w, /images/brand/svc-commerce-960.avif 960w, /images/brand/svc-commerce-1280.avif 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><source type="image/webp" srcset="/images/brand/svc-commerce-640.webp 640w, /images/brand/svc-commerce-960.webp 960w, /images/brand/svc-commerce-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><img src="/images/brand/svc-commerce-960.webp" alt="상품, 결제, 배송 흐름을 표현한 콘셉트 이미지" width="1600" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="s-body">
         <h3>커머스 및 외부 시스템 연동</h3>
         <div class="for">카페24 커스터마이징, 자체 쇼핑몰, 결제 · 물류 · ERP 연동</div>
         <p>이커머스, 카페24, API 연동, 데이터 처리, RPA 및 반복 업무 자동화 등 비즈니스에 특화된 기능을 구현합니다. PortOne · 토스페이먼츠 등 PG 결제 연동도 지원합니다.</p>
         <div class="tags"><span class="tag">카페24</span><span class="tag">PortOne</span><span class="tag">토스페이먼츠</span><span class="tag">API 연동</span></div>
         <a class="more" href="/shop">커머스 구축 자세히 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
       </article>
       <article class="service-card reveal">
-        <div class="s-ico"><svg class="ico"><use href="#i-cloud"/></svg></div>
-        <div class="s-no">06</div>
+        <div class="s-media"><picture><source type="image/avif" srcset="/images/brand/svc-cloud-640.avif 640w, /images/brand/svc-cloud-960.avif 960w, /images/brand/svc-cloud-1280.avif 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><source type="image/webp" srcset="/images/brand/svc-cloud-640.webp 640w, /images/brand/svc-cloud-960.webp 960w, /images/brand/svc-cloud-1280.webp 1280w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) 50vw, 400px"><img src="/images/brand/svc-cloud-960.webp" alt="서버와 클라우드 연결을 표현한 콘셉트 이미지" width="1600" height="1000" loading="lazy" decoding="async"></picture></div>
+        <div class="s-body">
         <h3>클라우드 및 시스템 고도화</h3>
         <div class="for">인프라 구성, 성능 개선, 리뉴얼, 운영 유지보수</div>
         <p>기존 시스템의 성능 개선, 기능 확장, 기술 전환, 클라우드 인프라 및 안정적인 운영을 지원합니다. 다른 업체가 만든 시스템도 현황을 검토한 뒤 개선과 유지보수를 진행합니다.</p>
         <div class="tags"><span class="tag">AWS</span><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">리뉴얼</span></div>
         <a class="more" href="#contact" data-type="유지보수 · 고도화">고도화 문의하기 <svg class="ico"><use href="#i-arrow"/></svg></a>
+        </div>
       </article>
     </div>
   </div>
@@ -1031,40 +1009,56 @@
       <button class="pf-filter" data-filter="biz" role="tab" aria-selected="false">ERP · 공공</button>
       <button class="pf-filter" data-filter="app" role="tab" aria-selected="false">모바일 앱</button>
     </div>
-    <div class="pf-grid">
-      <article class="pf-card reveal" data-cat="ai">
+    <div class="pf-grid" id="pfMain">
+      <article class="pf-card reveal" data-cat="ai" tabindex="0" role="button" aria-haspopup="dialog" aria-label="랭뷰 (Langview) 상세 보기">
         <div class="pf-thumb"><img src="images/pf-langview.webp" alt="랭뷰(LangView) - 전국 대학 외국인 유학생을 위한 강의 · 강연 실시간 다국어 자막 AI 통역 서비스" loading="lazy" width="800" height="450"><span class="badge">운영 중</span></div>
         <div class="pf-body">
           <div class="pf-cat">AI · 실시간 강의 통역</div>
           <h3 class="pf-title">랭뷰 (Langview)</h3>
+          <p class="pf-sum">강의 · 강연을 말하는 즉시 여러 언어 자막으로 띄우는 실시간 AI 통역 서비스</p>
+          <div class="tags"><span class="tag">AI STT</span><span class="tag">Soniox</span><span class="tag">Google STT</span><span class="tag more">+2</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
           <div class="pf-psr">
             <div class="pf-row p"><span class="k">문제</span><span class="v">한국어 강의를 듣는 외국인 유학생이 수업 내용을 실시간으로 따라가기 어려움</span></div>
             <div class="pf-row c"><span class="k">과제</span><span class="v">말하는 즉시 자막이 떠야 하는 실시간성과 강의 환경의 음성 인식 정확도를 함께 확보</span></div>
             <div class="pf-row s"><span class="k">해결</span><span class="v">Soniox STT + Google STT 하이브리드 음성 인식과 AI 번역으로, 말하는 즉시 여러 언어 자막을 띄우는 구조 설계</span></div>
             <div class="pf-row r"><span class="k">결과</span><span class="v">전국 대학 외국인 유학생 대상으로 운영 중. 대학 강의뿐 아니라 강연 · 세미나에서도 사용</span></div>
           </div>
-          <div class="tags"><span class="tag">AI STT</span><span class="tag">Soniox</span><span class="tag">Google STT</span><span class="tag">실시간 번역</span><span class="tag">대학 강의</span></div>
+            <div class="tags"><span class="tag">AI STT</span><span class="tag">Soniox</span><span class="tag">Google STT</span><span class="tag">실시간 번역</span><span class="tag">대학 강의</span></div>
+            
+          </div>
         </div>
       </article>
-      <article class="pf-card reveal" data-cat="biz commerce">
+      <article class="pf-card reveal" data-cat="biz commerce" tabindex="0" role="button" aria-haspopup="dialog" aria-label="착한식탁 · 농수산물 B2B ERP 상세 보기">
         <div class="pf-thumb"><img src="images/pf-chakhantable.webp" alt="착한식탁 - 농수산물 B2B ERP 대시보드 (주문 자동 수집 · 매출 집계 · AI 운영 브리핑)" loading="lazy" width="800" height="450"></div>
         <div class="pf-body">
           <div class="pf-cat">B2B · ERP / RPA</div>
           <h3 class="pf-title">착한식탁 · 농수산물 B2B ERP</h3>
+          <p class="pf-sum">흩어진 판매 채널의 주문 수집부터 매출 집계까지 자동화한 유통 ERP</p>
+          <div class="tags"><span class="tag">카페24</span><span class="tag">ERP</span><span class="tag">RPA</span><span class="tag more">+1</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
           <div class="pf-psr">
             <div class="pf-row p"><span class="k">문제</span><span class="v">수기 발 · 수신과 흩어진 거래 관리로 집계에 많은 손이 감</span></div>
             <div class="pf-row c"><span class="k">과제</span><span class="v">카페24 · RPA · 외부 판매 채널 등 서로 다른 시스템의 주문 데이터를 하나로 통합</span></div>
             <div class="pf-row s"><span class="k">해결</span><span class="v">카페24 기반 웹 서비스 + 아톡(ATALK) RPA 자동 수집 + 샤방넷 · 주문 · 결제 연동</span></div>
             <div class="pf-row r"><span class="k">결과</span><span class="v">주문 수집부터 매출 집계까지 자동화된 유통 ERP</span></div>
           </div>
-          <div class="tags"><span class="tag">카페24</span><span class="tag">ERP</span><span class="tag">RPA</span><span class="tag">외부 연동</span></div>
+            <div class="tags"><span class="tag">카페24</span><span class="tag">ERP</span><span class="tag">RPA</span><span class="tag">외부 연동</span></div>
+            
+          </div>
         </div>
       </article>
-      <article class="pf-card reveal" data-cat="commerce">
-        <a class="pf-thumb" href="https://socksking.com/3d" target="_blank" rel="noopener"><img src="images/pf-socksking.webp" alt="삭스킹 3D 셀프 디자인 - 양말에 색상 · 로고 · 패턴을 입혀 360도로 미리 보는 화면" loading="lazy" width="800" height="450"><span class="badge">운영 중</span></a>
+      <article class="pf-card reveal" data-cat="commerce" tabindex="0" role="button" aria-haspopup="dialog" aria-label="삭스킹 (Socks King) 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-socksking.webp" alt="삭스킹 3D 셀프 디자인 - 양말에 색상 · 로고 · 패턴을 입혀 360도로 미리 보는 화면" loading="lazy" width="800" height="450"><span class="badge">운영 중</span></div>
         <div class="pf-body">
           <div class="pf-cat">3D 셀프 디자인 · D2C 커머스</div>
           <h3 class="pf-title">삭스킹 (Socks King)</h3>
+          <p class="pf-sum">양말에 색상 · 로고 · 패턴을 입혀 360도로 확인하고 바로 주문하는 3D 셀프 디자인 커머스</p>
+          <div class="tags"><span class="tag">Three.js</span><span class="tag">WebGL</span><span class="tag">AWS</span><span class="tag more">+2</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
           <div class="pf-psr">
             <div class="pf-row p"><span class="k">문제</span><span class="v">글과 시안 파일로만 주문하던 양말 제작이라, 완성품을 미리 보기 어려움</span></div>
             <div class="pf-row c"><span class="k">과제</span><span class="v">브라우저에서 3D 모델에 색상 · 로고 · 패턴을 즉시 반영하고, 디자인 결과를 주문 데이터로 전달</span></div>
@@ -1072,29 +1066,40 @@
             <div class="pf-row r"><span class="k">결과</span><span class="v">디자인부터 주문 전송까지 한 화면에서 끝나는 D2C 플랫폼</span></div>
             <div class="pf-row i"><span class="k">범위</span><span class="v">풀스택 개발, AWS 클라우드 환경 구축, Supabase DB 설계, 인프라 구성 · 운영</span></div>
           </div>
-          <div class="tags"><span class="tag">Three.js</span><span class="tag">WebGL</span><span class="tag">AWS</span><span class="tag">Supabase</span><span class="tag">주문 연동</span></div>
-          <a class="pf-link" href="https://socksking.com/3d" target="_blank" rel="noopener">3D 디자인 직접 해보기 ↗</a>
+            <div class="tags"><span class="tag">Three.js</span><span class="tag">WebGL</span><span class="tag">AWS</span><span class="tag">Supabase</span><span class="tag">주문 연동</span></div>
+            <a class="pf-link" href="https://socksking.com/3d" target="_blank" rel="noopener">3D 디자인 직접 해보기 ↗</a>
+          </div>
         </div>
       </article>
-      <article class="pf-card reveal" data-cat="biz">
+      <article class="pf-card reveal" data-cat="biz" tabindex="0" role="button" aria-haspopup="dialog" aria-label="장애 중 · 고등부 성인권 교육 멀티미디어 상세 보기">
         <div class="pf-thumb"><img src="images/pf-multimedia.webp" alt="장애 중/고등부 성인권 교육 멀티미디어 교재 화면" loading="lazy" width="800" height="450"><span class="badge">운영 중</span></div>
         <div class="pf-body">
           <div class="pf-cat">공공 · 정부 국가과제</div>
           <h3 class="pf-title">장애 중 · 고등부 성인권 교육 멀티미디어</h3>
+          <p class="pf-sum">수어 · 자막 · 인터랙션을 갖춰 장애 학생이 스스로 학습하는 멀티미디어 교재</p>
+          <div class="tags"><span class="tag">접근성</span><span class="tag">멀티미디어</span><span class="tag">공공 프로젝트</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
           <div class="pf-psr">
             <div class="pf-row p"><span class="k">문제</span><span class="v">장애 학생이 스스로 학습할 수 있는 접근성 높은 교재 필요</span></div>
             <div class="pf-row c"><span class="k">과제</span><span class="v">수어 · 자막 · 인터랙션 등 장애 학생의 접근성 요건을 충족하는 교재 구성</span></div>
             <div class="pf-row s"><span class="k">해결</span><span class="v">특수교육 전문기관과 수어 · 자막 · 인터랙션을 갖춘 멀티미디어 교재 개발</span></div>
             <div class="pf-row r"><span class="k">결과</span><span class="v">과제 일정과 산출물 기준에 맞춰 납품, 교육 현장에서 운영 중</span></div>
           </div>
-          <div class="tags"><span class="tag">접근성</span><span class="tag">멀티미디어</span><span class="tag">공공 프로젝트</span></div>
+            <div class="tags"><span class="tag">접근성</span><span class="tag">멀티미디어</span><span class="tag">공공 프로젝트</span></div>
+            
+          </div>
         </div>
       </article>
-      <article class="pf-card reveal" data-cat="commerce">
-        <a class="pf-thumb" href="https://kr.panenalabs.com" target="_blank" rel="noopener"><img src="images/pf-panena.webp" alt="파네나 공식몰 - 장 타입별 유산균 D2C 쇼핑몰 화면" loading="lazy" width="800" height="420"><span class="badge">운영 중</span></a>
+      <article class="pf-card reveal" data-cat="commerce" tabindex="0" role="button" aria-haspopup="dialog" aria-label="파네나 (PANENA) 공식몰 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-panena.webp" alt="파네나 공식몰 - 장 타입별 유산균 D2C 쇼핑몰 화면" loading="lazy" width="800" height="420"><span class="badge">운영 중</span></div>
         <div class="pf-body">
           <div class="pf-cat">D2C 커머스 · Next.js 풀스택</div>
           <h3 class="pf-title">파네나 (PANENA) 공식몰</h3>
+          <p class="pf-sum">장 타입 진단, 제품 추천, 구매와 섭취 기록까지 한 흐름으로 잇는 D2C 공식몰</p>
+          <div class="tags"><span class="tag">Next.js</span><span class="tag">AWS</span><span class="tag">Supabase</span><span class="tag more">+2</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
           <div class="pf-psr">
             <div class="pf-row p"><span class="k">문제</span><span class="v">장 타입에 따라 맞는 유산균이 다른데, 일반 쇼핑몰로는 고객이 스스로 고르기 어려움</span></div>
             <div class="pf-row c"><span class="k">과제</span><span class="v">진단 결과에 따른 제품 추천과 구매 · 섭취 기록을 하나의 회원 흐름과 데이터 구조로 연결</span></div>
@@ -1102,28 +1107,185 @@
             <div class="pf-row r"><span class="k">결과</span><span class="v">테스트 · 구매 · 기록이 한곳에서 이어지는 브랜드 공식몰 운영 중</span></div>
             <div class="pf-row i"><span class="k">범위</span><span class="v">풀스택 개발, AWS 클라우드 환경 구축, Supabase DB 설계, 인프라 구성 · 운영</span></div>
           </div>
-          <div class="tags"><span class="tag">Next.js</span><span class="tag">AWS</span><span class="tag">Supabase</span><span class="tag">PG 결제</span><span class="tag">진단 테스트</span></div>
-          <a class="pf-link" href="https://kr.panenalabs.com" target="_blank" rel="noopener">사이트 보기 ↗</a>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">AWS</span><span class="tag">Supabase</span><span class="tag">PG 결제</span><span class="tag">진단 테스트</span></div>
+            <a class="pf-link" href="https://kr.panenalabs.com" target="_blank" rel="noopener">사이트 보기 ↗</a>
+          </div>
         </div>
       </article>
-      <article class="pf-card reveal" data-cat="app">
+      <article class="pf-card reveal" data-cat="app" tabindex="0" role="button" aria-haspopup="dialog" aria-label="신사타 · 24시간 실시간 사주 상담 앱 상세 보기">
         <div class="pf-thumb"><img src="images/pf-sinsata.webp" alt="신사타 - 24시간 실시간 사주 상담 앱 (실시간 채팅 · 시간 예약 · 안심번호 예약 전화)" loading="lazy" width="800" height="450"></div>
         <div class="pf-body">
           <div class="pf-cat">모바일 앱 · 실시간 상담</div>
           <h3 class="pf-title">신사타 · 24시간 실시간 사주 상담 앱</h3>
+          <p class="pf-sum">실시간 채팅 · 시간 예약 · 안심번호 통화를 갖춘 iOS · Android 상담 앱</p>
+          <div class="tags"><span class="tag">iOS · Android</span><span class="tag">실시간 채팅</span><span class="tag">안심번호(Masking Call)</span><span class="tag more">+1</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
           <div class="pf-psr">
             <div class="pf-row p"><span class="k">문제</span><span class="v">고객이 원하는 시간에 상담사와 연결되기 어렵고, 전화 상담 때 개인 번호가 노출되는 부담</span></div>
             <div class="pf-row c"><span class="k">과제</span><span class="v">실시간 채팅 · 시간 예약 · 안심번호 통화를 하나의 앱 흐름으로 연결</span></div>
             <div class="pf-row s"><span class="k">해결</span><span class="v">실시간 채팅과 24시간 시간 예약, Masking Call(안심번호) 기반 예약 전화 기능 구현</span></div>
             <div class="pf-row r"><span class="k">결과</span><span class="v">iOS · Android 앱으로 출시</span></div>
           </div>
-          <div class="tags"><span class="tag">iOS · Android</span><span class="tag">실시간 채팅</span><span class="tag">안심번호(Masking Call)</span><span class="tag">예약 시스템</span></div>
+            <div class="tags"><span class="tag">iOS · Android</span><span class="tag">실시간 채팅</span><span class="tag">안심번호(Masking Call)</span><span class="tag">예약 시스템</span></div>
+            
+          </div>
         </div>
       </article>
     </div>
-    <p class="pf-note reveal">위 프로젝트는 주식회사 한지가 수행한 작업이며, 대표의 이전 직장 프로젝트는 아래 <a href="#about">경력</a>에 따로 표기했습니다.<br>공개하기 어려운 사내 시스템 작업도 있습니다. 상세 자료는 <a href="#contact" data-cta="portfolio">상담 때 보여드립니다 →</a></p>
+    <p class="pf-note reveal">위 6개 프로젝트는 주식회사 한지가 수행한 작업입니다. 아래 대표 경력 프로젝트와 <a href="#about">경력</a>은 대표의 이전 재직 시 경험으로 구분해 표기했습니다.<br>카드를 누르면 문제 · 과제 · 해결 · 결과를 볼 수 있습니다. 공개하기 어려운 사내 시스템 작업의 상세 자료는 <a href="#contact" data-cta="portfolio">상담 때 보여드립니다 →</a></p>
+    <div class="pf-career" id="career-projects">
+      <div class="pf-career-head">
+        <div class="section-label">CAREER PROJECTS</div>
+        <h3 class="pf-career-title">대표 경력 프로젝트</h3>
+        <p>대표가 이전 SI 개발사 · 기업 재직 시 참여한 대기업 프로젝트입니다. <b>주식회사 한지의 수주 실적이 아니며</b>, 한지의 기술 경험을 이해하실 수 있도록 함께 소개합니다.</p>
+      </div>
+      <div class="pf-grid pf-grid-career">
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="아시아나항공 예매 관리자 시스템 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-asiana-admin.webp" alt="아시아나항공 예매 관리자 시스템 — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">아시아나항공 · 온라인 채널</div>
+          <h3 class="pf-title">아시아나항공 예매 관리자 시스템</h3>
+          <p class="pf-sum">온라인 채널 개편 프로젝트에서 예매 관리자 화면 80개 이상과 모바일 앱 연동 API를 개발</p>
+          <div class="tags"><span class="tag">Spring</span><span class="tag">관리자 시스템</span><span class="tag">앱 API</span><span class="tag more">+2</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">항공 예매 영역의 관리자 시스템을 Spring 기반 사내 솔루션으로 항공사 플랫폼에 맞게 적용</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">운임규정 · 이벤트 · 앱 버전 · 아마데우스 로그(XML) 관리 등 관리자 화면 80개 이상, 모바일 앱 연동 API, 알림 발송 모듈과 통계 차트, 메뉴 · 유저 · 롤 권한 및 이력 관리, 보안성 검토(Fortify) 대응과 설계서 · 매뉴얼 작성</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · SI 개발사 소속으로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">Spring</span><span class="tag">관리자 시스템</span><span class="tag">앱 API</span><span class="tag">권한 관리</span><span class="tag">Fortify</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="업그레이드 스탠바이 부가서비스 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-asiana-upgrade.webp" alt="업그레이드 스탠바이 부가서비스 — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">아시아나항공 · 부가서비스</div>
+          <h3 class="pf-title">업그레이드 스탠바이 부가서비스</h3>
+          <p class="pf-sum">비즈니스석 잔여석 업그레이드를 신청 · 확정하는 유료 부가서비스의 고객 화면과 관리자 백오피스 개발</p>
+          <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">SMS 공통 모듈</span><span class="tag more">+1</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">비즈니스석 잔여석을 정해진 가격에 신청받고 출발 전 업그레이드 여부를 확정하는 신규 유료 부가서비스</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">신청 · 신청내역 · 완료 · 환불 화면, 마이페이지 알림함 · 구매내역, 신청 · 확정 안내 SMS 공통 모듈, 연동 전문 로그 조회 관리자 백오피스</span></div>
+              <div class="pf-row r"><span class="k">기간</span><span class="v">2018년 8월 – 2018년 12월 (프론트엔드 · 백엔드)</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · SI 개발사 소속으로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">SMS 공통 모듈</span><span class="tag">백오피스</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="OCR 문서 인식 업무 자동화 솔루션 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-ssg-ocr.webp" alt="OCR 문서 인식 업무 자동화 솔루션 — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">OCR · 업무 자동화</div>
+          <h3 class="pf-title">OCR 문서 인식 업무 자동화 솔루션</h3>
+          <p class="pf-sum">OpenText 기반으로 문서를 인식해 필요한 값을 추출하고 업무에 맞게 자동 처리하는 솔루션 개발</p>
+          <div class="tags"><span class="tag">OCR</span><span class="tag">OpenText</span><span class="tag">업무 자동화</span><span class="tag more">+1</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">SAP 밖에서도 쓸 수 있도록 업무 흐름에 따라 들어오는 문서를 OCR로 인식 · 추출해 자동 처리하는 구조</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">OCR 문서 인식 · 문자 추출과 업무별 자동 처리 로직 개발, 솔루션 데모 개발 · 시연 · 발표</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · 신세계I&amp;C SI 조직 소속으로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">OCR</span><span class="tag">OpenText</span><span class="tag">업무 자동화</span><span class="tag">데이터 추출</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="노브랜드버거 앱 주문 백오피스 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-nobrand.webp" alt="노브랜드버거 앱 주문 백오피스 — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">신세계푸드 · 앱 주문</div>
+          <h3 class="pf-title">노브랜드버거 앱 주문 백오피스</h3>
+          <p class="pf-sum">앱 주문을 OMS로 관리하는 주문 · 회원 · 점포 백오피스와 쿠폰 · 스탬프, PG 대사 배치를 신규 개발</p>
+          <div class="tags"><span class="tag">백오피스</span><span class="tag">배치</span><span class="tag">PG 대사</span><span class="tag more">+1</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">프로모션 조건에 따른 쿠폰 지급까지 포함한 주문 · 회원 · 점포 관리 시스템</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">백오피스 설계 · 개발(쿠폰/스탬프, 회원, 점포 · 메뉴 관리), 쿠폰 · 스탬프 발급과 PG 대사 · 승인 배치, 웹서버/WAS 구성 참여와 Jenkins 배포 구성</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · SI 조직 소속으로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">백오피스</span><span class="tag">배치</span><span class="tag">PG 대사</span><span class="tag">Jenkins</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="겨울 e-프리퀀시 고도화 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-starbucks.webp" alt="겨울 e-프리퀀시 고도화 — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">스타벅스 · 시즌 이벤트</div>
+          <h3 class="pf-title">겨울 e-프리퀀시 고도화</h3>
+          <p class="pf-sum">음료 구매 시 스티커를 적립해 사은품으로 교환하는 시즌 이벤트 시스템 고도화와 오픈 대응 참여</p>
+          <div class="tags"><span class="tag">이벤트 시스템</span><span class="tag">통합 테스트</span><span class="tag">오픈 대응</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">음료 구매로 스티커가 쌓이고 사은품으로 교환하는 시즌 이벤트 시스템 고도화</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">현업 협의 기반 기능 개선 개발, 단위 · 통합 테스트 산출물 작성과 3자 테스트 협업, 파일럿 오픈 대응과 오픈 시나리오 작성</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · SI 조직 소속으로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">이벤트 시스템</span><span class="tag">통합 테스트</span><span class="tag">오픈 대응</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="까사미아 3D 가상 쇼룸 CMS 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-casamia.webp" alt="까사미아 3D 가상 쇼룸 CMS — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">신세계까사 · 3D 가상 쇼룸</div>
+          <h3 class="pf-title">까사미아 3D 가상 쇼룸 CMS</h3>
+          <p class="pf-sum">가구 3D 에셋 정보를 관리하는 CMS 구축과 렌더샷 · 파노라마 화면 구현 참여</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">CMS</span><span class="tag">3D</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">가구를 3D로 만들어 가상 쇼룸에 배치하고 렌더샷 · 파노라마 이미지를 만드는 차세대 시스템</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">가구 이미지 · 에셋 정보를 관리하는 CMS 구축, 렌더샷 · 파노라마 기능 페이지 구현(React)</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · SI 조직 소속으로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">React</span><span class="tag">CMS</span><span class="tag">3D</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="pf-card career reveal" tabindex="0" role="button" aria-haspopup="dialog" aria-label="BEES 주문 플랫폼 · 도매사 ERP 연동 상세 보기">
+        <div class="pf-thumb"><img src="images/pf-career-obbeer-bees.webp" alt="BEES 주문 플랫폼 · 도매사 ERP 연동 — 대표 이전 경력 프로젝트 소개 이미지" loading="lazy" width="800" height="800"><span class="badge">대표 경력</span></div>
+        <div class="pf-body">
+          <div class="pf-cat">오비맥주 · B2B 주문 플랫폼</div>
+          <h3 class="pf-title">BEES 주문 플랫폼 · 도매사 ERP 연동</h3>
+          <p class="pf-sum">B2B 주문 플랫폼 BEES와 도매사 ERP 사이의 인터페이스를 정의하고 REST API 연동을 설계 · 관리</p>
+          <div class="tags"><span class="tag">REST API</span><span class="tag">ERP 연동</span><span class="tag">B2B 플랫폼</span><span class="tag more">+1</span></div>
+          <div class="pf-foot"><span class="pf-more">자세히 보기 <span aria-hidden="true">→</span></span></div>
+          <div class="pf-detail" hidden>
+            <div class="pf-psr">
+              <div class="pf-row c"><span class="k">개요</span><span class="v">B2B 주문 플랫폼 BEES 도입 프로젝트에서 플랫폼과 K-Connect, 각 도매사 ERP 간 주문 · 거래 데이터 연동</span></div>
+              <div class="pf-row s"><span class="k">담당</span><span class="v">플랫폼 · K-Connect · 도매사 ERP 간 인터페이스 정의, 업무 흐름에 맞춘 REST API 연동 설계와 운영 관리</span></div>
+              <div class="pf-row i"><span class="k">참여</span><span class="v">대표 이전 경력 · Integration Manager로 참여</span></div>
+            </div>
+            <div class="tags"><span class="tag">REST API</span><span class="tag">ERP 연동</span><span class="tag">B2B 플랫폼</span><span class="tag">인터페이스 설계</span></div>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
   </div>
 </section>
+
+<dialog id="pfModal" class="pf-modal" aria-labelledby="pfmTitle">
+  <div class="pfm-inner">
+    <button type="button" class="pfm-close" aria-label="닫기" autofocus>×</button>
+    <div class="pfm-media"></div>
+    <div class="pfm-body">
+      <div class="pf-cat pfm-cat"></div>
+      <h3 id="pfmTitle" class="pfm-title"></h3>
+      <p class="pfm-sum"></p>
+      <div class="pfm-detail"></div>
+      <div class="pfm-cta"><a href="#contact" class="btn btn-primary" data-cta="pf-modal">비슷한 프로젝트 상담하기 <svg class="ico arrow"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</dialog>
 
 <!-- GOV -->
 <section id="gov-band" aria-labelledby="govTitle">
@@ -1642,7 +1804,8 @@
 
   // ── 포트폴리오 필터 ──
   var filters = document.querySelectorAll('.pf-filter');
-  var cards = document.querySelectorAll('.pf-card');
+  var cards = document.querySelectorAll('#pfMain .pf-card');
+  var allCards = document.querySelectorAll('.pf-card');
   filters.forEach(function (f) {
     f.addEventListener('click', function () {
       filters.forEach(function (x) { x.classList.remove('active'); x.setAttribute('aria-selected', 'false'); });
@@ -1654,6 +1817,39 @@
       });
     });
   });
+
+  // 분류별 개수 표시
+  filters.forEach(function (f) {
+    var k = f.dataset.filter, n = 0;
+    cards.forEach(function (c) { if (k === 'all' || c.dataset.cat.split(' ').indexOf(k) > -1) n++; });
+    var sp = document.createElement('span'); sp.className = 'cnt'; sp.textContent = n; f.appendChild(sp);
+  });
+
+  // ── 포트폴리오 상세 모달 ──
+  var pfm = document.getElementById('pfModal');
+  if (pfm && typeof pfm.showModal === 'function') {
+    var lastCard = null;
+    function openPf(c) {
+      lastCard = c;
+      pfm.querySelector('.pfm-media').innerHTML = c.querySelector('.pf-thumb').innerHTML;
+      var im = pfm.querySelector('.pfm-media img'); if (im) { im.loading = 'eager'; }
+      pfm.querySelector('.pfm-cat').textContent = c.querySelector('.pf-cat').textContent;
+      pfm.querySelector('.pfm-title').textContent = c.querySelector('.pf-title').textContent;
+      pfm.querySelector('.pfm-sum').textContent = c.querySelector('.pf-sum').textContent;
+      pfm.querySelector('.pfm-detail').innerHTML = c.querySelector('.pf-detail').innerHTML;
+      pfm.showModal(); document.body.classList.add('pf-lock'); pfm.scrollTop = 0;
+    }
+    allCards.forEach(function (c) {
+      c.addEventListener('click', function (e) { if (e.target.closest('a')) return; openPf(c); });
+      c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openPf(c); } });
+    });
+    pfm.addEventListener('close', function () { document.body.classList.remove('pf-lock'); if (lastCard) lastCard.focus(); });
+    pfm.querySelector('.pfm-close').addEventListener('click', function () { pfm.close(); });
+    pfm.addEventListener('click', function (e) { if (e.target === pfm) pfm.close(); });
+    pfm.querySelector('.pfm-cta a').addEventListener('click', function () { pfm.close(); });
+  } else {
+    document.querySelectorAll('.pf-detail').forEach(function (d) { d.hidden = false; });
+  }
 
   // ── 파일 첨부 ──
   var fileInput = document.getElementById('fileInput');

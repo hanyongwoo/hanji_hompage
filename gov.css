@@ -29,7 +29,7 @@
   .doc-col ul { list-style:none; display:grid; gap:9px; }
   .doc-col li { font-size:14.5px; color:var(--text); display:flex; gap:9px; align-items:flex-start; line-height:1.55; }
   .doc-col li::before { content:''; width:14px; height:17px; border:1.5px solid var(--primary); border-radius:2px; flex-shrink:0; margin-top:2px; background: linear-gradient(var(--primary),var(--primary)) 3px 5px/6px 1.5px no-repeat, linear-gradient(var(--primary),var(--primary)) 3px 9px/6px 1.5px no-repeat; }
-  .doc-foot { margin-top:22px; padding:16px 20px; border-radius:10px; background:var(--accent-lt); font-size:14px; color:#6E5636; line-height:1.8; max-width:880px; }
+  .doc-foot { margin-top:22px; padding:16px 20px; border-radius:10px; background:var(--accent-lt); font-size:14px; color:var(--text-2); line-height:1.8; max-width:880px; }
 
   /* ── 일정 ── */
   .sched { list-style:none; max-width:860px; position:relative; padding-left:34px; }
@@ -55,13 +55,13 @@
 /* ── 지원사업 카드 ── */
 .prog-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:16px; }
 .prog { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:24px 22px; display:flex; flex-direction:column; }
-.prog.hl { border-color: var(--primary); }
+.prog.hl { border-color: var(--line-1); }
 .prog .p-cat { font-size:12px; font-weight:800; color:var(--accent); letter-spacing:.04em; margin-bottom:4px; }
 .prog h3 { font-size:17.5px; font-weight:800; letter-spacing:-0.02em; margin-bottom:12px; }
 .prog dl { display:grid; gap:10px; flex:1; }
 .prog dt { font-size:12px; font-weight:800; color:var(--primary); }
 .prog dd { font-size:14px; color:var(--sub); line-height:1.7; }
-.prog .p-note { margin-top:12px; font-size:12.5px; color:#8C6B42; background:var(--accent-lt); padding:8px 10px; border-radius:8px; line-height:1.6; }
+.prog .p-note { margin-top:12px; font-size:12.5px; color:var(--text-2); background:var(--accent-lt); padding:8px 10px; border-radius:8px; line-height:1.6; }
 .prog a { margin-top:12px; font-size:13.5px; font-weight:800; color:var(--primary); text-decoration:none; }
 
 /* ── 단계별 지원 ── */

@@ -35,6 +35,7 @@
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/gov.css">
 <link rel="stylesheet" href="/quick.css">
+<link rel="stylesheet" href="/brand.css">
 
 <script type="application/ld+json">
 {
@@ -107,45 +108,43 @@
 </head>
 <body>
 
-<nav>
-  <a href="/" class="logo" aria-label="홈으로"><span class="mark"><img src="/favicon.svg" alt="" width="28" height="28"></span><small>HANJI Inc.</small></a>
-  <ul id="navMenu">
-    <li><a href="/ai">AI 솔루션</a></li>
-    <li><a href="/web">웹 · 앱 개발</a></li>
-    <li><a href="/gov">정부지원사업</a></li>
-    <li><a href="/shop">커머스</a></li>
-    <li><a href="/#portfolio">프로젝트</a></li>
-    <li><a href="/?type=gov#contact" class="nav-cta">개발 상담</a></li>
-  </ul>
-  <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
-    <span></span><span></span><span></span>
-  </button>
+<nav class="site-nav" id="siteNav">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="주식회사 한지 홈">
+      <span class="mark"><img src="/favicon.svg" alt="" width="30" height="30"></span><b>주식회사 한지</b><span class="en">HANJI Inc.</span>
+    </a>
+    <ul id="navMenu">
+      <li><a href="/ai">AI 솔루션</a></li>
+      <li><a href="/web">웹 · 앱 개발</a></li>
+      <li><a href="/shop">커머스</a></li>
+      <li><a href="/gov" aria-current="page">정부지원사업</a></li>
+      <li><a href="/#portfolio">포트폴리오</a></li>
+      <li><a href="/#company">회사 소개</a></li>
+      <li><a href="/#contact" class="nav-cta" data-cta="nav">프로젝트 문의</a></li>
+    </ul>
+    <button id="navToggle" class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </nav>
 
-<div class="breadcrumb">
-  <a href="/">홈</a><span class="sep">›</span>정부지원사업 개발
-</div>
-
-<header class="page-hero has-media">
-  <div class="ph-copy">
-  <div class="eyebrow">STARTUP &amp; GOVERNMENT PROJECTS</div>
-  <h1>창업의 시작부터<br><span class="accent">사업화의 완성까지.</span></h1>
-  <p class="lead">정부지원사업의 목표와 협약 일정에 맞춰 <strong>기술 기획, MVP 개발, 서비스 구축 및 고도화</strong>를 지원합니다.<br>사업계획 단계의 개발 견적부터 결과물 납품 및 정산 증빙까지, 한지가 함께합니다.</p>
-  <div class="btns">
-    <a href="/?type=gov#contact" class="btn-primary" data-cta="gov-hero">정부지원사업 개발 상담</a>
-    <a href="#tiers" class="btn-ghost">단계별 개발 견적 보기</a>
-    <a href="https://pf.kakao.com/_xaxokDX/chat" class="btn-kakao" target="_blank" rel="noopener" data-cta="hero-kakao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.86 5.32 4.66 6.74l-.95 3.48c-.09.33.29.6.58.41l4.15-2.75c.51.07 1.03.12 1.56.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카톡으로 바로 상담</a>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="crumb"><a href="/">홈</a><span class="sep">›</span>정부지원사업 개발</div>
+      <p class="eyebrow">STARTUP &amp; GOVERNMENT PROJECTS</p>
+      <h1 class="hero-title">창업의 시작부터<br><span class="accent">사업화의 완성까지.</span></h1>
+      <p class="hero-lead">사업계획 단계의 기술 검토부터 MVP 개발, 납품 · 증빙까지.<br>협약 일정에 맞춰 함께 준비합니다.</p>
+      <div class="hero-actions">
+        <a href="/?type=gov#contact" class="btn btn-primary" data-cta="gov-hero">정부지원사업 개발 상담</a>
+        <a href="#tiers" class="btn btn-ghost">단계별 개발 견적 보기</a>
+        <a href="https://pf.kakao.com/_xaxokDX/chat" class="btn btn-kakao" target="_blank" rel="noopener" data-cta="hero-kakao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.86 5.32 4.66 6.74l-.95 3.48c-.09.33.29.6.58.41l4.15-2.75c.51.07 1.03.12 1.56.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg>카톡으로 바로 상담</a>
+      </div>
+      <ul class="hero-points"><li>사업계획 단계 기술 검토</li><li>협약 일정 기반 수행 계획</li><li>법인 명의 증빙 서류 발행</li></ul>
+    </div>
+    <figure class="hero-media"><picture><source type="image/avif" srcset="/images/brand/svc-gov-640.avif 640w, /images/brand/svc-gov-960.avif 960w, /images/brand/svc-gov-1280.avif 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><source type="image/webp" srcset="/images/brand/svc-gov-640.webp 640w, /images/brand/svc-gov-960.webp 960w, /images/brand/svc-gov-1280.webp 1280w" sizes="(max-width: 960px) calc(100vw - 40px), 600px"><img src="/images/brand/svc-gov-960.webp" alt="단계별 성장과 일정을 표현한 콘셉트 이미지" width="1600" height="1000" fetchpriority="high" decoding="async"></picture></figure>
   </div>
-  <div class="trust">
-    <span>사업계획 단계 기술 검토</span>
-    <span>사업비 및 사업 목표 기반 맞춤 견적</span>
-    <span>협약 일정 기반 프로젝트 수행 계획</span>
-    <span>법인 명의 증빙 서류 발행</span>
-    <span>실제 공공 · 정부과제 수행 경험</span>
-  </div>
-  </div>
-  <figure class="ph-media"><picture><source type="image/avif" srcset="/images/brand/hero-government-640.avif 640w, /images/brand/hero-government-1024.avif 1024w, /images/brand/hero-government-1600.avif 1600w" sizes="(max-width: 1000px) calc(100vw - 40px), 46vw"><source type="image/webp" srcset="/images/brand/hero-government-640.webp 640w, /images/brand/hero-government-1024.webp 1024w, /images/brand/hero-government-1600.webp 1600w" sizes="(max-width: 1000px) calc(100vw - 40px), 46vw"><img src="/images/brand/hero-government-1600.webp" alt="웹·앱 프로토타입과 개발 일정이 놓인 창업 기획 콘셉트 이미지" width="1672" height="941" fetchpriority="high" decoding="async"></picture></figure>
-</header>
+</section>
 
 <section class="section alt" id="programs">
   <div class="section-label">PROGRAMS</div>
@@ -470,35 +469,37 @@
 </section>
 
 <footer>
-  <div class="footer-top">
-    <div class="footer-brand">
-      <div class="footer-logo">주식회사 한지</div>
-      <p>소프트웨어 개발과 IT 솔루션 구축을 전문으로 하는 기술 기업입니다. 웹·앱 서비스, AI 솔루션, ERP · 엔터프라이즈 시스템, 커머스와 정부지원사업 MVP 개발을 수행합니다.</p>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">주식회사 한지</div>
+        <p>소프트웨어 개발과 IT 솔루션 구축을 전문으로 하는 기술 기업입니다. 웹·앱 서비스, AI 솔루션, ERP · 엔터프라이즈 시스템, 커머스와 정부지원사업 MVP 개발을 수행합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h5>SERVICES</h5>
+        <ul>
+          <li><a href="/ai">AI 솔루션 · 업무 자동화</a></li>
+          <li><a href="/web">웹 · 앱 · 홈페이지 개발</a></li>
+          <li><a href="/gov">정부지원사업 · MVP 개발</a></li>
+          <li><a href="/shop">커머스 · 카페24 구축</a></li>
+          <li><a href="/#portfolio">포트폴리오</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>COMPANY</h5>
+        <p>
+          상호 · 주식회사 한지<br>
+          대표 · 한용우<br>
+          사업자등록번호 · 704-86-02287<br>
+          전화 · <a href="tel:+821086773480">010-8677-3480</a><br>
+          이메일 · <a href="mailto:nasms88@naver.com">nasms88@naver.com</a>
+        </p>
+      </div>
     </div>
-    <div class="footer-col">
-      <h5>SERVICES</h5>
-      <ul>
-        <li><a href="/ai">AI 솔루션 · 업무 자동화</a></li>
-        <li><a href="/web">웹 · 앱 · 홈페이지 개발</a></li>
-        <li><a href="/gov">정부지원사업 · MVP 개발</a></li>
-        <li><a href="/shop">커머스 · 카페24 구축</a></li>
-        <li><a href="/#portfolio">포트폴리오</a></li>
-      </ul>
+    <div class="footer-bottom">
+      <div>© 2026 주식회사 한지 (HANJI Inc.) All rights reserved.</div>
+      <div>Made with care in Korea</div>
     </div>
-    <div class="footer-col">
-      <h5>COMPANY</h5>
-      <p>
-        상호 · 주식회사 한지<br>
-        대표 · 한용우<br>
-        사업자등록번호 · 704-86-02287<br>
-        전화 · <a href="tel:+821086773480" style="color:#C7CCD3;">010-8677-3480</a><br>
-        이메일 · <a href="mailto:nasms88@naver.com" style="color:#C7CCD3;">nasms88@naver.com</a>
-      </p>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <div>© 2026 주식회사 한지 (HANJI Inc.) All rights reserved.</div>
-    <div><a href="/" style="color:#6B7682;text-decoration:none;">← 메인으로</a></div>
   </div>
 </footer>
 
