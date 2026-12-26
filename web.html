@@ -9,7 +9,7 @@
 <meta name="description" content="비즈니스 요구사항과 사용자 경험을 고려한 맞춤형 웹·모바일 서비스 및 플랫폼 개발과 법인 홈페이지 제작을 지원합니다. Next.js·React·Spring Boot 기반, 세금계산서 발행 법인 주식회사 한지.">
 <meta name="keywords" content="법인 홈페이지 제작, 홈페이지 제작 견적, 풀스택 개발 외주, 웹 서비스 개발, Next.js 개발, React 개발, Spring Boot 개발 외주, Node.js 개발, REST API 개발, 반응형 홈페이지 제작, 홈페이지 리뉴얼, 웹 외주 개발사, 세금계산서 발행 개발사">
 <meta name="author" content="주식회사 한지 (HANJI Inc.)">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://hanjilabs.co.kr/web">
 
 <!-- Open Graph -->
@@ -19,14 +19,16 @@
 <meta property="og:title" content="법인 홈페이지 제작 · 웹·앱 · 플랫폼 개발 | 주식회사 한지">
 <meta property="og:description" content="비즈니스 요구사항과 사용자 경험을 고려한 맞춤형 웹·모바일 서비스 및 플랫폼 개발과 법인 홈페이지 제작을 지원합니다. Next.js·React·Spring Boot 기반, 세금계산서 발행 법인 주식회사 한지.">
 <meta property="og:url" content="https://hanjilabs.co.kr/web">
-<meta property="og:image" content="https://hanjilabs.co.kr/og-image.png">
+<meta property="og:image" content="https://hanjilabs.co.kr/og-web.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="주식회사 한지 웹 · 앱 플랫폼 개발">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="법인 홈페이지 제작 · 웹·앱 · 플랫폼 개발 | 주식회사 한지">
 <meta name="twitter:description" content="비즈니스 요구사항과 사용자 경험을 고려한 맞춤형 웹·모바일 서비스 및 플랫폼 개발과 법인 홈페이지 제작을 지원합니다. Next.js·React·Spring Boot 기반, 세금계산서 발행 법인 주식회사 한지.">
-<meta name="twitter:image" content="https://hanjilabs.co.kr/og-image.png">
+<meta name="twitter:image" content="https://hanjilabs.co.kr/og-web.png">
+<meta name="twitter:image:alt" content="주식회사 한지 웹 · 앱 플랫폼 개발">
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/logo.png">
@@ -44,11 +46,10 @@
   "serviceType": "법인 홈페이지 제작 · 풀스택 웹 개발",
   "name": "풀스택 웹 서비스 개발",
   "provider": {
+    "@id": "https://hanjilabs.co.kr/#organization",
     "@type": "Organization",
     "name": "주식회사 한지",
-    "url": "https://hanjilabs.co.kr/",
-    "telephone": "+82-10-8677-3480",
-    "email": "nasms88@naver.com"
+    "url": "https://hanjilabs.co.kr/"
   },
   "areaServed": "KR",
   "description": "Next.js·React·Spring Boot·Node.js 기반 법인 홈페이지 제작과 풀스택 웹 서비스 개발. 기획·프론트엔드·백엔드·배포까지 하나의 책임 체계로 수행합니다.",
@@ -61,8 +62,18 @@
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://hanjilabs.co.kr/" },
-    { "@type": "ListItem", "position": 2, "name": "풀스택 웹·홈페이지 제작", "item": "https://hanjilabs.co.kr/web" }
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://hanjilabs.co.kr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "풀스택 웹·홈페이지 제작",
+      "item": "https://hanjilabs.co.kr/web"
+    }
   ]
 }
 </script>
@@ -75,22 +86,34 @@
     {
       "@type": "Question",
       "name": "법인 홈페이지 제작 비용은 어떻게 책정되나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "페이지 수, 필요한 기능(게시판·예약·결제·회원·관리자 등), 디자인 범위에 따라 기능 단위로 항목을 나눠 견적을 드립니다. 불필요한 기능은 권하지 않고 정말 필요한 범위만 제안합니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "페이지 수, 필요한 기능(게시판·예약·결제·회원·관리자 등), 디자인 범위에 따라 기능 단위로 항목을 나눠 견적을 드립니다. 불필요한 기능은 권하지 않고 정말 필요한 범위만 제안합니다."
+      }
     },
     {
       "@type": "Question",
       "name": "어떤 기술로 개발하나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "프론트엔드는 Next.js·React, 백엔드는 Spring Boot·Node.js, 데이터베이스는 MySQL·PostgreSQL·Supabase를 주로 사용합니다. 프로젝트 성격에 가장 잘 맞는 조합을 제안해 드립니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "프론트엔드는 Next.js·React, 백엔드는 Spring Boot·Node.js, 데이터베이스는 MySQL·PostgreSQL·Supabase를 주로 사용합니다. 프로젝트 성격에 가장 잘 맞는 조합을 제안해 드립니다."
+      }
     },
     {
       "@type": "Question",
       "name": "기존 홈페이지 리뉴얼이나 유지보수도 가능한가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "네, 신규 구축뿐 아니라 기존 사이트 리뉴얼, 기능 추가, 성능 개선, 운영 유지보수까지 가능합니다. 코드 인수인계만 있어도 이어받아 작업할 수 있습니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 신규 구축뿐 아니라 기존 사이트 리뉴얼, 기능 추가, 성능 개선, 운영 유지보수까지 가능합니다. 코드 인수인계만 있어도 이어받아 작업할 수 있습니다."
+      }
     },
     {
       "@type": "Question",
       "name": "세금계산서 발행이 가능한가요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "네, 주식회사 한지는 정식 등록 법인(704-86-02287)으로 세금계산서 발행이 가능합니다." }
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 주식회사 한지는 정식 등록 법인(704-86-02287)으로 세금계산서 발행이 가능합니다."
+      }
     }
   ]
 }

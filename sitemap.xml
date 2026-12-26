@@ -24,6 +24,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://hanjilabs.co.kr/web"/>
+    <image:image>
+      <image:loc>https://hanjilabs.co.kr/og-web.png</image:loc>
+      <image:title>주식회사 한지 - 웹 · 앱 플랫폼 개발</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hanjilabs.co.kr/shop</loc>
@@ -31,6 +35,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://hanjilabs.co.kr/shop"/>
+    <image:image>
+      <image:loc>https://hanjilabs.co.kr/og-shop.png</image:loc>
+      <image:title>주식회사 한지 - 커머스 구축</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hanjilabs.co.kr/ai</loc>
@@ -38,6 +46,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://hanjilabs.co.kr/ai"/>
+    <image:image>
+      <image:loc>https://hanjilabs.co.kr/og-ai.png</image:loc>
+      <image:title>주식회사 한지 - AI 솔루션 개발</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://hanjilabs.co.kr/gov</loc>
@@ -45,5 +57,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://hanjilabs.co.kr/gov"/>
+    <image:image>
+      <image:loc>https://hanjilabs.co.kr/og-gov.png</image:loc>
+      <image:title>주식회사 한지 - 정부지원사업 MVP · 서비스 개발</image:title>
+    </image:image>
   </url>
 </urlset>
