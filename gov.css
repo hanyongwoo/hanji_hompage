@@ -1,0 +1,87 @@
+/* ════════════════════════════════════════════
+   정부지원사업 페이지 공통 스타일 (/gov 및 향후 /gov/* 상세 페이지)
+   styles.css 다음에 불러옵니다.
+   ════════════════════════════════════════════ */
+  /* ── 3단계 견적안 ── */
+  .tier-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:20px; align-items: stretch; }
+  .tier { position:relative; background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:30px 26px 26px; display:flex; flex-direction:column; }
+  .tier.pick { border-color: var(--primary); box-shadow: var(--shadow-lg); }
+  .tier .pick-badge { position:absolute; top:-12px; left:24px; background:var(--primary); color:#fff; font-size:12px; font-weight:800; padding:4px 12px; border-radius:100px; }
+  .tier .no { font-size:12.5px; font-weight:800; color:var(--primary); letter-spacing:.08em; }
+  .tier h3 { font-size:20px; font-weight:800; letter-spacing:-0.03em; margin:4px 0 6px; }
+  .tier .fit { font-size:14px; color:var(--sub); line-height:1.7; min-height:48px; }
+  .tier .meta { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0 18px; }
+  .tier .meta span { font-size:12.5px; font-weight:700; padding:4px 10px; border-radius:100px; background:var(--bg2); color:var(--sub); }
+  .tier .meta span.wk { background:var(--primary-lt); color:var(--primary-dk); }
+  .tier ul { list-style:none; display:grid; gap:9px; flex:1; padding-top:16px; border-top:1px dashed var(--border); }
+  .tier li { font-size:14.5px; color:var(--text); line-height:1.6; display:flex; gap:8px; }
+  .tier li::before { content:'✓'; color:var(--primary); font-weight:800; flex-shrink:0; }
+  .tier li.inherit { color:var(--sub); font-weight:700; }
+  .tier li.inherit::before { content:'+'; }
+  .tier .price { margin-top:20px; font-size:13.5px; color:var(--muted); }
+  .tier-note { margin-top:22px; font-size:14px; color:var(--sub); line-height:1.8; max-width:820px; }
+
+  /* ── 증빙 서류 ── */
+  .doc-grid { display:grid; grid-template-columns: repeat(4,1fr); gap:16px; }
+  .doc-col { background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:24px 22px; }
+  .doc-col h4 { font-size:13px; font-weight:800; color:var(--primary); letter-spacing:.04em; margin-bottom:4px; }
+  .doc-col .when { font-size:12.5px; color:var(--muted); margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid var(--border); }
+  .doc-col ul { list-style:none; display:grid; gap:9px; }
+  .doc-col li { font-size:14.5px; color:var(--text); display:flex; gap:9px; align-items:flex-start; line-height:1.55; }
+  .doc-col li::before { content:''; width:14px; height:17px; border:1.5px solid var(--primary); border-radius:2px; flex-shrink:0; margin-top:2px; background: linear-gradient(var(--primary),var(--primary)) 3px 5px/6px 1.5px no-repeat, linear-gradient(var(--primary),var(--primary)) 3px 9px/6px 1.5px no-repeat; }
+  .doc-foot { margin-top:22px; padding:16px 20px; border-radius:10px; background:var(--accent-lt); font-size:14px; color:#6E5636; line-height:1.8; max-width:880px; }
+
+  /* ── 일정 ── */
+  .sched { list-style:none; max-width:860px; position:relative; padding-left:34px; }
+  .sched::before { content:''; position:absolute; left:11px; top:10px; bottom:10px; width:2px; background:var(--border); }
+  .sched li { position:relative; padding-bottom:28px; }
+  .sched li:last-child { padding-bottom:0; }
+  .sched li::before { content:''; position:absolute; left:-30px; top:6px; width:16px; height:16px; border-radius:50%; background:var(--surface); border:3px solid var(--primary); }
+  .sched li.key::before { background:var(--primary); }
+  .sched .when { font-size:13px; font-weight:800; color:var(--primary); }
+  .sched .t { font-size:17px; font-weight:800; letter-spacing:-0.02em; margin:2px 0 4px; }
+  .sched p { font-size:14.5px; color:var(--sub); line-height:1.8; }
+  .sched p b { color:var(--text); }
+
+  @media (max-width: 1000px) {
+    .tier-grid { grid-template-columns: 1fr; max-width:560px; gap:28px; }
+    .tier .fit { min-height:0; }
+    .doc-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 560px) {
+    .doc-grid { grid-template-columns: 1fr; }
+  }
+
+/* ── 지원사업 카드 ── */
+.prog-grid { display:grid; grid-template-columns: repeat(3,1fr); gap:16px; }
+.prog { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:24px 22px; display:flex; flex-direction:column; }
+.prog.hl { border-color: var(--primary); }
+.prog .p-cat { font-size:12px; font-weight:800; color:var(--accent); letter-spacing:.04em; margin-bottom:4px; }
+.prog h3 { font-size:17.5px; font-weight:800; letter-spacing:-0.02em; margin-bottom:12px; }
+.prog dl { display:grid; gap:10px; flex:1; }
+.prog dt { font-size:12px; font-weight:800; color:var(--primary); }
+.prog dd { font-size:14px; color:var(--sub); line-height:1.7; }
+.prog .p-note { margin-top:12px; font-size:12.5px; color:#8C6B42; background:var(--accent-lt); padding:8px 10px; border-radius:8px; line-height:1.6; }
+.prog a { margin-top:12px; font-size:13.5px; font-weight:800; color:var(--primary); text-decoration:none; }
+
+/* ── 단계별 지원 ── */
+.steps { display:grid; grid-template-columns: repeat(5,1fr); gap:14px; }
+.stp { background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:22px 18px; }
+.section.alt .stp { background:var(--bg); }
+.stp .s-no { font-size:12px; font-weight:900; color:var(--primary); letter-spacing:.08em; }
+.stp h3 { font-size:16.5px; font-weight:800; letter-spacing:-0.02em; margin:4px 0 12px; padding-bottom:12px; border-bottom:1px solid var(--border); }
+.stp ul { list-style:none; display:grid; gap:8px; }
+.stp li { font-size:13.5px; color:var(--sub); line-height:1.6; display:flex; gap:7px; }
+.stp li::before { content:'·'; color:var(--primary); font-weight:900; }
+
+/* ── 안내 문구 ── */
+.notice { margin-top:22px; padding:16px 20px; border-radius:10px; background:var(--navy-lt); font-size:13.5px; color:var(--navy); line-height:1.8; max-width:880px; }
+.notice b { font-weight:800; }
+
+@media (max-width: 1100px) {
+  .steps { grid-template-columns: repeat(2,1fr); }
+  .prog-grid { grid-template-columns: repeat(2,1fr); }
+}
+@media (max-width: 640px) {
+  .steps, .prog-grid { grid-template-columns: 1fr; }
+}

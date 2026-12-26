@@ -22,14 +22,14 @@
 
   <!-- Eyebrow -->
   <line x1="80" y1="220" x2="124" y2="220" stroke="#2E7D6B" stroke-width="2"/>
-  <text x="140" y="226" font-size="20" font-weight="700" fill="#2E7D6B" letter-spacing="3">FULL-STACK · AI · COMMERCE</text>
+  <text x="140" y="226" font-size="20" font-weight="700" fill="#2E7D6B" letter-spacing="3">YOUR BUSINESS, OUR TECHNOLOGY</text>
 
   <!-- 메인 카피 -->
-  <text x="80" y="320" font-size="76" font-weight="700" fill="#1F2A37" letter-spacing="-2">비즈니스의 문제를</text>
-  <text x="80" y="410" font-size="76" font-weight="800" fill="#2E7D6B" letter-spacing="-2">코드로 풀어내는 일</text>
+  <text x="80" y="320" font-size="76" font-weight="700" fill="#1F2A37" letter-spacing="-2">비즈니스의 가능성을</text>
+  <text x="80" y="410" font-size="76" font-weight="800" fill="#2E7D6B" letter-spacing="-2">기술로 실현합니다.</text>
 
   <!-- 서브 카피 -->
-  <text x="80" y="490" font-size="26" font-weight="500" fill="#4B5A6B">12년 차 시니어 개발자가 함께하는 풀스택 웹 서비스 개발</text>
+  <text x="80" y="490" font-size="26" font-weight="500" fill="#4B5A6B">웹·앱 서비스 · AI 솔루션 · ERP · 엔터프라이즈 시스템</text>
 
   <!-- 우측 하단 도메인 -->
   <text x="80" y="560" font-size="22" font-weight="700" fill="#8C97A3">hanjilabs.co.kr</text>

@@ -28,7 +28,7 @@
     '<button type="button" class="qm-item" data-copy="' + MAIL + '" data-cta="qm-mail">' +
       '<span class="qm-ic">' + I.mail + '</span><span class="qm-lb">메일</span><span class="qm-tip">' + MAIL + ' · 클릭하면 복사</span></button>' +
     '<a class="qm-item qm-quote" href="' + quoteHref + '" data-cta="qm-quote">' +
-      '<span class="qm-ic">' + I.quote + '</span><span class="qm-lb">견적</span><span class="qm-tip">무료 상담 · 견적 요청</span></a>' +
+      '<span class="qm-ic">' + I.quote + '</span><span class="qm-lb">견적</span><span class="qm-tip">프로젝트 상담 · 견적 요청</span></a>' +
     '<div class="qm-sep" aria-hidden="true"></div>' +
     '<button type="button" class="qm-item qm-top" aria-label="맨 위로">' +
       '<span class="qm-ic">' + I.top + '</span><span class="qm-lb">TOP</span></button>';

@@ -32,7 +32,9 @@ export default async function handler(req, res) {
   const {
     name = '', contact = '', type = '', message = '',
     budget = '', timeline = '', source = '', website = '',
-    attachment = null
+    attachment = null,
+    // 정부지원사업 문의 전용 (선택 항목 · 없으면 메일에 표시하지 않음)
+    govProgram = '', govStage = '', govDeadline = '', govDevType = '', govDocs = ''
   } = body || {};
 
   // 스팸 봇 방지 (사람에게는 보이지 않는 필드가 채워져 있으면 조용히 무시)
@@ -44,12 +46,50 @@ export default async function handler(req, res) {
     return res.status(400).json({ ok: false, error: '필수 항목이 비어 있습니다.' });
   }
 
-  if (attachment && attachment.size > 3 * 1024 * 1024) {
-    return res.status(400).json({ ok: false, error: '첨부파일은 3MB 이하여야 합니다.' });
+  // 입력값 서버 검증: 문자열 길이 제한과 정부지원사업 선택 항목의 허용값
+  const LIMITS = { name: 100, contact: 100, type: 50, message: 5000, budget: 50, timeline: 50, source: 50,
+    govProgram: 120, govStage: 20, govDeadline: 20, govDevType: 100, govDocs: 200 };
+  const fields = { name, contact, type, message, budget, timeline, source, govProgram, govStage, govDeadline, govDevType, govDocs };
+  for (const [k, v] of Object.entries(fields)) {
+    if (typeof v !== 'string' || v.length > LIMITS[k]) {
+      return res.status(400).json({ ok: false, error: '입력값이 올바르지 않습니다.' });
+    }
+  }
+  const STAGES = ['', '신청 준비', '선정 완료', '협약 진행', '후속 개발', '기타'];
+  const DEV_TYPES = ['MVP', '웹', '앱', 'AI', '플랫폼', '기타'];
+  const DOCS = ['견적서', '계약서', '세금계산서', '거래명세서', '검수 확인 자료', '소스코드 · 산출물', '중간점검 시연 자료', '기타'];
+  const inList = (csv, list) => !csv || csv.split(', ').every((x) => list.includes(x));
+  if (!STAGES.includes(govStage) || !inList(govDevType, DEV_TYPES) || !inList(govDocs, DOCS)
+      || (govDeadline && govDeadline !== '미정' && !/^\d{4}-\d{2}-\d{2}$/.test(govDeadline))) {
+    return res.status(400).json({ ok: false, error: '입력값이 올바르지 않습니다.' });
+  }
+
+  // 첨부파일 서버 측 검증: 실제 내용 크기와 허용 확장자 확인 (브라우저 검사만으로는 우회 가능)
+  if (attachment) {
+    const ALLOWED_EXT = ['pdf', 'doc', 'docx', 'hwp', 'hwpx', 'txt', 'xls', 'xlsx', 'ppt', 'pptx', 'png', 'jpg', 'jpeg', 'zip'];
+    const filename = String(attachment.filename || '');
+    const ext = filename.includes('.') ? filename.split('.').pop().toLowerCase() : '';
+    const content = String(attachment.content || '');
+    const realSize = Math.floor(content.length * 3 / 4);
+    if (!filename || !content || !ALLOWED_EXT.includes(ext)) {
+      return res.status(400).json({ ok: false, error: '허용되지 않는 첨부파일 형식입니다.' });
+    }
+    if (realSize > 3 * 1024 * 1024 || Number(attachment.size) > 3 * 1024 * 1024) {
+      return res.status(400).json({ ok: false, error: '첨부파일은 3MB 이하여야 합니다.' });
+    }
+    attachment.size = realSize;
   }
 
   const escape = (s) => String(s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+  const row = (label, value) => `
+        <tr><td style="padding:8px 12px;background:#F6EFE3;font-weight:bold;">${label}</td>
+            <td style="padding:8px 12px;border-bottom:1px solid #E5E1D8;">${escape(value)}</td></tr>`;
+  const govRows = [
+    ['지원사업명', govProgram], ['진행 단계', govStage], ['협약 종료 · 납품일', govDeadline],
+    ['개발 유형', govDevType], ['필요 증빙 · 산출물', govDocs]
+  ].filter(([, v]) => String(v || '').trim()).map(([l, v]) => row(l, v)).join('');
 
   const subject = `[한지 홈페이지 문의] ${name} (${type || '유형 미선택'}${budget ? ' · ' + budget : ''})`;
 
@@ -68,7 +108,7 @@ export default async function handler(req, res) {
         <tr><td style="padding:8px 12px;background:#F4F1EB;font-weight:bold;">희망 일정</td>
             <td style="padding:8px 12px;border-bottom:1px solid #E5E1D8;">${escape(timeline || '미정')}</td></tr>
         <tr><td style="padding:8px 12px;background:#F4F1EB;font-weight:bold;">유입 버튼</td>
-            <td style="padding:8px 12px;border-bottom:1px solid #E5E1D8;color:#8C97A3;">${escape(source || '-')}</td></tr>
+            <td style="padding:8px 12px;border-bottom:1px solid #E5E1D8;color:#8C97A3;">${escape(source || '-')}</td></tr>${govRows}
       </table>
       <h3 style="margin-top:24px;color:#2E7D6B;">프로젝트 내용</h3>
       <div style="background:#FBFAF7;padding:16px;border-left:3px solid #2E7D6B;white-space:pre-wrap;">
